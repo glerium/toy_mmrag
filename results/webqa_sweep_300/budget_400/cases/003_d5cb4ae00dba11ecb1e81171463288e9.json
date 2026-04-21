@@ -1,0 +1,588 @@
+{
+  "guid": "d5cb4ae00dba11ecb1e81171463288e9",
+  "query": "Are the steps closer together on the spiral staircase at the Vatican Museum or the spiral staircase at Peabody Institute?",
+  "answers": [
+    "The steps on the spiral staircase are closer together at the Peabody Institute than at the Vatican Museum."
+  ],
+  "query_category": "choose",
+  "gold_doc_pages": [],
+  "gold_image_pages": [
+    1,
+    2
+  ],
+  "methods": {
+    "no_compression": {
+      "predicted_type": "n/a",
+      "total_cost": 558,
+      "docs": [
+        {
+          "page_id": 16,
+          "title": "Peabody Institute Library (Peabody, Massachusetts)",
+          "is_positive": false,
+          "text": "Peabody Institute Library (Peabody, Massachusetts). At a Danvers Selectmen meeting that was held in June 1852 the town voted that the library be named the Peabody Institute after George Peabody."
+        },
+        {
+          "page_id": 12,
+          "title": "George Peabody",
+          "is_positive": false,
+          "text": "George Peabody. His birthplace at 205 Washington Street in the City of Peabody is now operated and preserved as the George Peabody House Museum, a museum dedicated to interpreting his life and legacy."
+        },
+        {
+          "page_id": 9,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Spiral steps with centre columns or perimeter support do not have this limitation. Building codes may limit the use of spiral stairs to small areas or secondary usage if their treads are not sufficiently wide or have risers above nine and a half inches."
+        },
+        {
+          "page_id": 10,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. The CN Tower's staircase reaches the main deck level after 1,776 steps and the Sky Pod above after 2,579 steps; it is the tallest metal staircase on Earth."
+        },
+        {
+          "page_id": 8,
+          "title": "Vatican Museums",
+          "is_positive": false,
+          "text": "Vatican Museums. The Bramante Staircase is a double spiral staircase designed by Giuseppe Momo in 1932. The staircase has two parts, a double helix, and is of shallow incline, being a stepped ramp rather than a true staircase."
+        },
+        {
+          "page_id": 11,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Developments in manufacturing and design have led to the introduction of kit form spiral stairs. Steps and handrails can be bolted together to form a complete unit."
+        },
+        {
+          "page_id": 7,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. In self-supporting stairs the spiral needs to be steep to allow the weight to distribute safely down the spiral in the most vertical manner possible. Spiral steps with centre columns or perimeter support do not have this limitation."
+        },
+        {
+          "page_id": 13,
+          "title": "Museum",
+          "is_positive": false,
+          "text": "Museum. The Brooklyn Children's Museum was established in 1899 by the Brooklyn Institute of Arts and Sciences. It is often regarded as the first children's museum in the United States."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "is_positive": true,
+          "caption": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg/752px-Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg"
+        },
+        {
+          "page_id": 10,
+          "title": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "is_positive": false,
+          "caption": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Spiral_Walk%2C_The_Vatican_Museum_Rome_(6167019101).jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673",
+          "is_positive": false,
+          "caption": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673. Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673 Spectacular spiral staircase in the Vatican Museums in Vatican City designed by Giuseppe Momo in 1932.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg/682px-Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Spiral staircase in Haldon Belvedere",
+          "is_positive": false,
+          "caption": "Spiral staircase in Haldon Belvedere. Spiral staircase in Haldon Belvedere View down the spiral staircase in Haldon Belvedere, a folly on Haldon Hill, near Exeter, Devon.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Spiral_staircase_in_Haldon_Belvedere.jpg/800px-Spiral_staircase_in_Haldon_Belvedere.jpg"
+        },
+        {
+          "page_id": 3,
+          "title": "Circular staircase of the Vatican Museums",
+          "is_positive": false,
+          "caption": "Circular staircase of the Vatican Museums. Circular staircase of the Vatican Museums Circular staircase of the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Circular_staircase_of_the_Vatican_Museums.jpg/800px-Circular_staircase_of_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 6,
+          "title": "Spiral staircase in the Vatican Museums 2011 04",
+          "is_positive": false,
+          "caption": "Spiral staircase in the Vatican Museums 2011 04. Spiral staircase in the Vatican Museums 2011 04 Spiral staircase designed by Giuseppe Momo in 1932 in the Vatican Museums in Vatican City, Rome",
+          "imgUrl": "http://upload.wikimedia.org/wikipedia/commons/3/34/Spiral_staircase_in_the_Vatican_Museums_2011_04.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Spiral staircase in the Vatican Museums",
+          "is_positive": true,
+          "caption": "Spiral staircase in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Spiral_staircase_in_the_Vatican_Museums.jpg/800px-Spiral_staircase_in_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 8,
+          "title": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "is_positive": false,
+          "caption": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg/800px-Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg"
+        }
+      ]
+    },
+    "docs_only": {
+      "predicted_type": "image",
+      "total_cost": 558,
+      "docs": [
+        {
+          "page_id": 16,
+          "title": "Peabody Institute Library (Peabody, Massachusetts)",
+          "is_positive": false,
+          "text": "Peabody Institute Library (Peabody, Massachusetts). At a Danvers Selectmen meeting that was held in June 1852 the town voted that the library be named the Peabody Institute after George Peabody."
+        },
+        {
+          "page_id": 12,
+          "title": "George Peabody",
+          "is_positive": false,
+          "text": "George Peabody. His birthplace at 205 Washington Street in the City of Peabody is now operated and preserved as the George Peabody House Museum, a museum dedicated to interpreting his life and legacy."
+        },
+        {
+          "page_id": 9,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Spiral steps with centre columns or perimeter support do not have this limitation. Building codes may limit the use of spiral stairs to small areas or secondary usage if their treads are not sufficiently wide or have risers above nine and a half inches."
+        },
+        {
+          "page_id": 10,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. The CN Tower's staircase reaches the main deck level after 1,776 steps and the Sky Pod above after 2,579 steps; it is the tallest metal staircase on Earth."
+        },
+        {
+          "page_id": 8,
+          "title": "Vatican Museums",
+          "is_positive": false,
+          "text": "Vatican Museums. The Bramante Staircase is a double spiral staircase designed by Giuseppe Momo in 1932. The staircase has two parts, a double helix, and is of shallow incline, being a stepped ramp rather than a true staircase."
+        },
+        {
+          "page_id": 11,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Developments in manufacturing and design have led to the introduction of kit form spiral stairs. Steps and handrails can be bolted together to form a complete unit."
+        },
+        {
+          "page_id": 13,
+          "title": "Museum",
+          "is_positive": false,
+          "text": "Museum. The Brooklyn Children's Museum was established in 1899 by the Brooklyn Institute of Arts and Sciences. It is often regarded as the first children's museum in the United States."
+        },
+        {
+          "page_id": 7,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. In self-supporting stairs the spiral needs to be steep to allow the weight to distribute safely down the spiral in the most vertical manner possible. Spiral steps with centre columns or perimeter support do not have this limitation."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "is_positive": true,
+          "caption": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg/752px-Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg"
+        },
+        {
+          "page_id": 10,
+          "title": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "is_positive": false,
+          "caption": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Spiral_Walk%2C_The_Vatican_Museum_Rome_(6167019101).jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673",
+          "is_positive": false,
+          "caption": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673. Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673 Spectacular spiral staircase in the Vatican Museums in Vatican City designed by Giuseppe Momo in 1932.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg/682px-Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Spiral staircase in Haldon Belvedere",
+          "is_positive": false,
+          "caption": "Spiral staircase in Haldon Belvedere. Spiral staircase in Haldon Belvedere View down the spiral staircase in Haldon Belvedere, a folly on Haldon Hill, near Exeter, Devon.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Spiral_staircase_in_Haldon_Belvedere.jpg/800px-Spiral_staircase_in_Haldon_Belvedere.jpg"
+        },
+        {
+          "page_id": 3,
+          "title": "Circular staircase of the Vatican Museums",
+          "is_positive": false,
+          "caption": "Circular staircase of the Vatican Museums. Circular staircase of the Vatican Museums Circular staircase of the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Circular_staircase_of_the_Vatican_Museums.jpg/800px-Circular_staircase_of_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 6,
+          "title": "Spiral staircase in the Vatican Museums 2011 04",
+          "is_positive": false,
+          "caption": "Spiral staircase in the Vatican Museums 2011 04. Spiral staircase in the Vatican Museums 2011 04 Spiral staircase designed by Giuseppe Momo in 1932 in the Vatican Museums in Vatican City, Rome",
+          "imgUrl": "http://upload.wikimedia.org/wikipedia/commons/3/34/Spiral_staircase_in_the_Vatican_Museums_2011_04.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Spiral staircase in the Vatican Museums",
+          "is_positive": true,
+          "caption": "Spiral staircase in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Spiral_staircase_in_the_Vatican_Museums.jpg/800px-Spiral_staircase_in_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 8,
+          "title": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "is_positive": false,
+          "caption": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg/800px-Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg"
+        }
+      ]
+    },
+    "images_only": {
+      "predicted_type": "image",
+      "total_cost": 558,
+      "docs": [
+        {
+          "page_id": 16,
+          "title": "Peabody Institute Library (Peabody, Massachusetts)",
+          "is_positive": false,
+          "text": "Peabody Institute Library (Peabody, Massachusetts). At a Danvers Selectmen meeting that was held in June 1852 the town voted that the library be named the Peabody Institute after George Peabody."
+        },
+        {
+          "page_id": 12,
+          "title": "George Peabody",
+          "is_positive": false,
+          "text": "George Peabody. His birthplace at 205 Washington Street in the City of Peabody is now operated and preserved as the George Peabody House Museum, a museum dedicated to interpreting his life and legacy."
+        },
+        {
+          "page_id": 9,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Spiral steps with centre columns or perimeter support do not have this limitation. Building codes may limit the use of spiral stairs to small areas or secondary usage if their treads are not sufficiently wide or have risers above nine and a half inches."
+        },
+        {
+          "page_id": 10,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. The CN Tower's staircase reaches the main deck level after 1,776 steps and the Sky Pod above after 2,579 steps; it is the tallest metal staircase on Earth."
+        },
+        {
+          "page_id": 8,
+          "title": "Vatican Museums",
+          "is_positive": false,
+          "text": "Vatican Museums. The Bramante Staircase is a double spiral staircase designed by Giuseppe Momo in 1932. The staircase has two parts, a double helix, and is of shallow incline, being a stepped ramp rather than a true staircase."
+        },
+        {
+          "page_id": 11,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Developments in manufacturing and design have led to the introduction of kit form spiral stairs. Steps and handrails can be bolted together to form a complete unit."
+        },
+        {
+          "page_id": 7,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. In self-supporting stairs the spiral needs to be steep to allow the weight to distribute safely down the spiral in the most vertical manner possible. Spiral steps with centre columns or perimeter support do not have this limitation."
+        },
+        {
+          "page_id": 13,
+          "title": "Museum",
+          "is_positive": false,
+          "text": "Museum. The Brooklyn Children's Museum was established in 1899 by the Brooklyn Institute of Arts and Sciences. It is often regarded as the first children's museum in the United States."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "is_positive": true,
+          "caption": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg/752px-Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg"
+        },
+        {
+          "page_id": 10,
+          "title": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "is_positive": false,
+          "caption": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Spiral_Walk%2C_The_Vatican_Museum_Rome_(6167019101).jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673",
+          "is_positive": false,
+          "caption": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673. Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673 Spectacular spiral staircase in the Vatican Museums in Vatican City designed by Giuseppe Momo in 1932.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg/682px-Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Spiral staircase in Haldon Belvedere",
+          "is_positive": false,
+          "caption": "Spiral staircase in Haldon Belvedere. Spiral staircase in Haldon Belvedere View down the spiral staircase in Haldon Belvedere, a folly on Haldon Hill, near Exeter, Devon.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Spiral_staircase_in_Haldon_Belvedere.jpg/800px-Spiral_staircase_in_Haldon_Belvedere.jpg"
+        },
+        {
+          "page_id": 3,
+          "title": "Circular staircase of the Vatican Museums",
+          "is_positive": false,
+          "caption": "Circular staircase of the Vatican Museums. Circular staircase of the Vatican Museums Circular staircase of the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Circular_staircase_of_the_Vatican_Museums.jpg/800px-Circular_staircase_of_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Spiral staircase in the Vatican Museums",
+          "is_positive": true,
+          "caption": "Spiral staircase in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Spiral_staircase_in_the_Vatican_Museums.jpg/800px-Spiral_staircase_in_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 6,
+          "title": "Spiral staircase in the Vatican Museums 2011 04",
+          "is_positive": false,
+          "caption": "Spiral staircase in the Vatican Museums 2011 04. Spiral staircase in the Vatican Museums 2011 04 Spiral staircase designed by Giuseppe Momo in 1932 in the Vatican Museums in Vatican City, Rome",
+          "imgUrl": "http://upload.wikimedia.org/wikipedia/commons/3/34/Spiral_staircase_in_the_Vatican_Museums_2011_04.jpg"
+        },
+        {
+          "page_id": 8,
+          "title": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "is_positive": false,
+          "caption": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg/800px-Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg"
+        }
+      ]
+    },
+    "fixed_budget_full": {
+      "predicted_type": "multimodal",
+      "total_cost": 362,
+      "docs": [
+        {
+          "page_id": 16,
+          "title": "Peabody Institute Library (Peabody, Massachusetts)",
+          "is_positive": false,
+          "text": "Peabody Institute Library (Peabody, Massachusetts). At a Danvers Selectmen meeting that was held in June 1852 the town voted that the library be named the Peabody Institute after George Peabody."
+        },
+        {
+          "page_id": 12,
+          "title": "George Peabody",
+          "is_positive": false,
+          "text": "George Peabody. His birthplace at 205 Washington Street in the City of Peabody is now operated and preserved as the George Peabody House Museum, a museum dedicated to interpreting his life and legacy."
+        },
+        {
+          "page_id": 9,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Spiral steps with centre columns or perimeter support do not have this limitation. Building codes may limit the use of spiral stairs to small areas or secondary usage if their treads are not sufficiently wide or have risers above nine and a half inches."
+        },
+        {
+          "page_id": 10,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. The CN Tower's staircase reaches the main deck level after 1,776 steps and the Sky Pod above after 2,579 steps; it is the tallest metal staircase on Earth."
+        },
+        {
+          "page_id": 8,
+          "title": "Vatican Museums",
+          "is_positive": false,
+          "text": "Vatican Museums. The Bramante Staircase is a double spiral staircase designed by Giuseppe Momo in 1932. The staircase has two parts, a double helix, and is of shallow incline, being a stepped ramp rather than a true staircase."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "is_positive": true,
+          "caption": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg/752px-Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg"
+        },
+        {
+          "page_id": 10,
+          "title": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "is_positive": false,
+          "caption": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Spiral_Walk%2C_The_Vatican_Museum_Rome_(6167019101).jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673",
+          "is_positive": false,
+          "caption": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673. Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673 Spectacular spiral staircase in the Vatican Museums in Vatican City designed by Giuseppe Momo in 1932.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg/682px-Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Spiral staircase in Haldon Belvedere",
+          "is_positive": false,
+          "caption": "Spiral staircase in Haldon Belvedere. Spiral staircase in Haldon Belvedere View down the spiral staircase in Haldon Belvedere, a folly on Haldon Hill, near Exeter, Devon.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Spiral_staircase_in_Haldon_Belvedere.jpg/800px-Spiral_staircase_in_Haldon_Belvedere.jpg"
+        },
+        {
+          "page_id": 3,
+          "title": "Circular staircase of the Vatican Museums",
+          "is_positive": false,
+          "caption": "Circular staircase of the Vatican Museums. Circular staircase of the Vatican Museums Circular staircase of the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Circular_staircase_of_the_Vatican_Museums.jpg/800px-Circular_staircase_of_the_Vatican_Museums.jpg"
+        }
+      ]
+    },
+    "dynamic_no_cross_dedup": {
+      "predicted_type": "image",
+      "total_cost": 389,
+      "docs": [
+        {
+          "page_id": 16,
+          "title": "Peabody Institute Library (Peabody, Massachusetts)",
+          "is_positive": false,
+          "text": "Peabody Institute Library (Peabody, Massachusetts). At a Danvers Selectmen meeting that was held in June 1852 the town voted that the library be named the Peabody Institute after George Peabody."
+        },
+        {
+          "page_id": 12,
+          "title": "George Peabody",
+          "is_positive": false,
+          "text": "George Peabody. His birthplace at 205 Washington Street in the City of Peabody is now operated and preserved as the George Peabody House Museum, a museum dedicated to interpreting his life and legacy."
+        },
+        {
+          "page_id": 9,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Spiral steps with centre columns or perimeter support do not have this limitation. Building codes may limit the use of spiral stairs to small areas or secondary usage if their treads are not sufficiently wide or have risers above nine and a half inches."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "is_positive": true,
+          "caption": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg/752px-Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg"
+        },
+        {
+          "page_id": 10,
+          "title": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "is_positive": false,
+          "caption": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Spiral_Walk%2C_The_Vatican_Museum_Rome_(6167019101).jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673",
+          "is_positive": false,
+          "caption": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673. Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673 Spectacular spiral staircase in the Vatican Museums in Vatican City designed by Giuseppe Momo in 1932.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg/682px-Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Spiral staircase in Haldon Belvedere",
+          "is_positive": false,
+          "caption": "Spiral staircase in Haldon Belvedere. Spiral staircase in Haldon Belvedere View down the spiral staircase in Haldon Belvedere, a folly on Haldon Hill, near Exeter, Devon.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Spiral_staircase_in_Haldon_Belvedere.jpg/800px-Spiral_staircase_in_Haldon_Belvedere.jpg"
+        },
+        {
+          "page_id": 3,
+          "title": "Circular staircase of the Vatican Museums",
+          "is_positive": false,
+          "caption": "Circular staircase of the Vatican Museums. Circular staircase of the Vatican Museums Circular staircase of the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Circular_staircase_of_the_Vatican_Museums.jpg/800px-Circular_staircase_of_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Spiral staircase in the Vatican Museums",
+          "is_positive": true,
+          "caption": "Spiral staircase in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Spiral_staircase_in_the_Vatican_Museums.jpg/800px-Spiral_staircase_in_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 6,
+          "title": "Spiral staircase in the Vatican Museums 2011 04",
+          "is_positive": false,
+          "caption": "Spiral staircase in the Vatican Museums 2011 04. Spiral staircase in the Vatican Museums 2011 04 Spiral staircase designed by Giuseppe Momo in 1932 in the Vatican Museums in Vatican City, Rome",
+          "imgUrl": "http://upload.wikimedia.org/wikipedia/commons/3/34/Spiral_staircase_in_the_Vatican_Museums_2011_04.jpg"
+        },
+        {
+          "page_id": 8,
+          "title": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "is_positive": false,
+          "caption": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg/800px-Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg"
+        }
+      ]
+    },
+    "dynamic_full": {
+      "predicted_type": "image",
+      "total_cost": 389,
+      "docs": [
+        {
+          "page_id": 16,
+          "title": "Peabody Institute Library (Peabody, Massachusetts)",
+          "is_positive": false,
+          "text": "Peabody Institute Library (Peabody, Massachusetts). At a Danvers Selectmen meeting that was held in June 1852 the town voted that the library be named the Peabody Institute after George Peabody."
+        },
+        {
+          "page_id": 12,
+          "title": "George Peabody",
+          "is_positive": false,
+          "text": "George Peabody. His birthplace at 205 Washington Street in the City of Peabody is now operated and preserved as the George Peabody House Museum, a museum dedicated to interpreting his life and legacy."
+        },
+        {
+          "page_id": 9,
+          "title": "Stairs",
+          "is_positive": false,
+          "text": "Stairs. Spiral steps with centre columns or perimeter support do not have this limitation. Building codes may limit the use of spiral stairs to small areas or secondary usage if their treads are not sufficiently wide or have risers above nine and a half inches."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "is_positive": true,
+          "caption": "Looking down the spiral staircase, Peabody Institute, Mount Vernon Place Historic District",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg/752px-Looking_down_the_spiral_staircase%2C_Peabody_Institute%2C_Mount_Vernon_Place_Historic_District.jpg"
+        },
+        {
+          "page_id": 10,
+          "title": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "is_positive": false,
+          "caption": "The Spiral Walk, The Vatican Museum Rome (6167019101)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Spiral_Walk%2C_The_Vatican_Museum_Rome_(6167019101).jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673",
+          "is_positive": false,
+          "caption": "Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673. Rome - Vatican Museum - Spiral Staircase by Giuseppe Momo - 0673 Spectacular spiral staircase in the Vatican Museums in Vatican City designed by Giuseppe Momo in 1932.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg/682px-Rome_-_Vatican_Museum_-_Spiral_Staircase_by_Giuseppe_Momo_-_0673.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Spiral staircase in Haldon Belvedere",
+          "is_positive": false,
+          "caption": "Spiral staircase in Haldon Belvedere. Spiral staircase in Haldon Belvedere View down the spiral staircase in Haldon Belvedere, a folly on Haldon Hill, near Exeter, Devon.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Spiral_staircase_in_Haldon_Belvedere.jpg/800px-Spiral_staircase_in_Haldon_Belvedere.jpg"
+        },
+        {
+          "page_id": 3,
+          "title": "Circular staircase of the Vatican Museums",
+          "is_positive": false,
+          "caption": "Circular staircase of the Vatican Museums. Circular staircase of the Vatican Museums Circular staircase of the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Circular_staircase_of_the_Vatican_Museums.jpg/800px-Circular_staircase_of_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Spiral staircase in the Vatican Museums",
+          "is_positive": true,
+          "caption": "Spiral staircase in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Spiral_staircase_in_the_Vatican_Museums.jpg/800px-Spiral_staircase_in_the_Vatican_Museums.jpg"
+        },
+        {
+          "page_id": 6,
+          "title": "Spiral staircase in the Vatican Museums 2011 04",
+          "is_positive": false,
+          "caption": "Spiral staircase in the Vatican Museums 2011 04. Spiral staircase in the Vatican Museums 2011 04 Spiral staircase designed by Giuseppe Momo in 1932 in the Vatican Museums in Vatican City, Rome",
+          "imgUrl": "http://upload.wikimedia.org/wikipedia/commons/3/34/Spiral_staircase_in_the_Vatican_Museums_2011_04.jpg"
+        },
+        {
+          "page_id": 8,
+          "title": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "is_positive": false,
+          "caption": "Double spiral anticlockwise Staircase by Giuseppe Momo in the Vatican Museums",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg/800px-Double_spiral_anticlockwise_Staircase_by_Giuseppe_Momo_in_the_Vatican_Museums.jpg"
+        }
+      ]
+    }
+  }
+}

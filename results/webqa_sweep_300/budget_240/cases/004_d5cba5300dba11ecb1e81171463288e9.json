@@ -1,0 +1,482 @@
+{
+  "guid": "d5cba5300dba11ecb1e81171463288e9",
+  "query": "Is Old Main Street in Aberdeen as wide as Wangfujing street in Beijing?",
+  "answers": [
+    "Old Main Street in Aberdeen isn't as wide as Wangfujing street in Beijing."
+  ],
+  "query_category": "YesNo",
+  "gold_doc_pages": [],
+  "gold_image_pages": [
+    1,
+    2
+  ],
+  "methods": {
+    "no_compression": {
+      "predicted_type": "n/a",
+      "total_cost": 540,
+      "docs": [
+        {
+          "page_id": 3,
+          "title": "Wangfujing",
+          "is_positive": false,
+          "text": "Wangfujing. The street was also previously known as Morrison Street in English, after the Australian journalist George Ernest Morrison. Wangfujing is also one of the traditional downtown areas of Beijing, along with Liulichang."
+        },
+        {
+          "page_id": 5,
+          "title": "Beijing Mall",
+          "is_positive": false,
+          "text": "Beijing Mall. New Yansha Golden Street shopping mall') is a shopping mall at Wangfujing in Beijing, China, using the Phase II building of Beijing Hotel at 301 Wangfujing Street."
+        },
+        {
+          "page_id": 15,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. Large cities (such as state capitals) tend to forgo the use of \"Main Street\" or \"Main Road\" altogether, as commercial or transport activity may be concentrated along more than one street."
+        },
+        {
+          "page_id": 2,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. Many small Canadian cities and towns have a thoroughfare named Main Street (or, in French, Rue principale); in other cases, the main street of the community has a name particular to that community. The phrase \"a town where the main street is still called Main Street\" is occasionally used as being synonymous with small-town values."
+        },
+        {
+          "page_id": 7,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. The phrase \"a town where the main street is still called Main Street\" is occasionally used as being synonymous with small-town values."
+        },
+        {
+          "page_id": 11,
+          "title": "NBA Store",
+          "is_positive": false,
+          "text": "NBA Store. In 2006, it was reported that the NBA was planning to open its first store in Beijing, China (on Wangfujing Street) or Shanghai, China."
+        },
+        {
+          "page_id": 4,
+          "title": "Wangfujing station",
+          "is_positive": false,
+          "text": "Wangfujing station. Wangfujing Station (Chinese: 王府井站; pinyin: Wángfǔjǐng Zhàn) is a station on Line 1 of the Beijing Subway. The main exit is at the south end of Wangfujing shopping street."
+        },
+        {
+          "page_id": 12,
+          "title": "St. Joseph's Church, Beijing",
+          "is_positive": false,
+          "text": "St. Joseph's Church, Beijing. How to get there: take Beijing metro line no. 1 to Wangfujing station. Walk north along Wangfujing Street for 10 minutes: church is on your right."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 2,
+          "title": "Old Main Street Aberdeen 201508",
+          "is_positive": true,
+          "caption": "Old Main Street Aberdeen 201508",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Old_Main_Street_Aberdeen_201508.jpg/800px-Old_Main_Street_Aberdeen_201508.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Main Street in Port Jefferson, NY",
+          "is_positive": false,
+          "caption": "Main Street in Port Jefferson, NY. Main Street in Port Jefferson, NY View of Main Street in Port Jefferson, New York",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Main_Street_in_Port_Jefferson%2C_NY.jpg/800px-Main_Street_in_Port_Jefferson%2C_NY.jpg"
+        },
+        {
+          "page_id": 6,
+          "title": "Wangfujing Dajie, Beijing",
+          "is_positive": false,
+          "caption": "Wangfujing Dajie, Beijing. Wangfujing Dajie, Beijing Pedestrian-only portion of Wangfujing Dajie, in Beijing, PRC near the Wangfujing metro stop.Left : Wangfujing, Department store",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wangfujing_Dajie%2C_Beijing.JPG/800px-Wangfujing_Dajie%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 15,
+          "title": "Donghuamen Night Market",
+          "is_positive": false,
+          "caption": "Donghuamen Night Market. Donghuamen Night Market Donghuamen Night Market is a collection of food stalls containing a wide array of unusual delicacies from around China. It is found in Beijng, China",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Donghuamen_Night_Market.JPG/450px-Donghuamen_Night_Market.JPG"
+        },
+        {
+          "page_id": 1,
+          "title": "Wangfujing street, Beijing",
+          "is_positive": true,
+          "caption": "Wangfujing street, Beijing",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wangfujing_street%2C_Beijing.JPG/800px-Wangfujing_street%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 4,
+          "title": "Beijing apm, Wangfujing, 2008-07-14",
+          "is_positive": false,
+          "caption": "Beijing apm, Wangfujing, 2008-07-14. Beijing apm, Wangfujing, 2008-07-14 Beijing apm, a shopping mall at Wangfujing, Beijing, China",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Beijing_apm%2C_Wangfujing%2C_2008-07-14.jpg/800px-Beijing_apm%2C_Wangfujing%2C_2008-07-14.jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "BJ 北京 Beijing 王府井大街 Wangfujing Street Department Store Building facade Cartier shop sign Aug-2010",
+          "is_positive": false,
+          "caption": "BJ 北京 Beijing 王府井大街 Wangfujing Street Department Store Building facade Cartier shop sign Aug-2010. BJ 北京 Beijing 王府井大街 Wangfujing Street Department Store Building facade Cartier shop sign Aug-2010 zh:北京市東城區王府井王府井大街zh:行人專區",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/BJ_%E5%8C%97%E4%BA%AC_Beijing_%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%A4%A7%E8%A1%97_Wangfujing_Street_Department_Store_Building_facade_Cartier_shop_sign_Aug-2010.JPG/800px-BJ_%E5%8C%97%E4%BA%AC_Beijing_%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%A4%A7%E8%A1%97_Wangfujing_Street_Department_Store_Building_facade_Cartier_shop_sign_Aug-2010.JPG"
+        },
+        {
+          "page_id": 11,
+          "title": "Portlaoise Main Street 2010 09 01",
+          "is_positive": false,
+          "caption": "Portlaoise Main Street 2010 09 01. Portlaoise Main Street 2010 09 01 Main Street of Portlaoise, looking north-east.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Portlaoise_Main_Street_2010_09_01.jpg/800px-Portlaoise_Main_Street_2010_09_01.jpg"
+        }
+      ]
+    },
+    "docs_only": {
+      "predicted_type": "image",
+      "total_cost": 418,
+      "docs": [
+        {
+          "page_id": 3,
+          "title": "Wangfujing",
+          "is_positive": false,
+          "text": "Wangfujing. The street was also previously known as Morrison Street in English, after the Australian journalist George Ernest Morrison. Wangfujing is also one of the traditional downtown areas of Beijing, along with Liulichang."
+        },
+        {
+          "page_id": 5,
+          "title": "Beijing Mall",
+          "is_positive": false,
+          "text": "Beijing Mall. New Yansha Golden Street shopping mall') is a shopping mall at Wangfujing in Beijing, China, using the Phase II building of Beijing Hotel at 301 Wangfujing Street."
+        },
+        {
+          "page_id": 7,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. The phrase \"a town where the main street is still called Main Street\" is occasionally used as being synonymous with small-town values."
+        },
+        {
+          "page_id": 15,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. Large cities (such as state capitals) tend to forgo the use of \"Main Street\" or \"Main Road\" altogether, as commercial or transport activity may be concentrated along more than one street."
+        },
+        {
+          "page_id": 11,
+          "title": "NBA Store",
+          "is_positive": false,
+          "text": "NBA Store. In 2006, it was reported that the NBA was planning to open its first store in Beijing, China (on Wangfujing Street) or Shanghai, China."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 2,
+          "title": "Old Main Street Aberdeen 201508",
+          "is_positive": true,
+          "caption": "Old Main Street Aberdeen 201508",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Old_Main_Street_Aberdeen_201508.jpg/800px-Old_Main_Street_Aberdeen_201508.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Main Street in Port Jefferson, NY",
+          "is_positive": false,
+          "caption": "Main Street in Port Jefferson, NY. Main Street in Port Jefferson, NY View of Main Street in Port Jefferson, New York",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Main_Street_in_Port_Jefferson%2C_NY.jpg/800px-Main_Street_in_Port_Jefferson%2C_NY.jpg"
+        },
+        {
+          "page_id": 6,
+          "title": "Wangfujing Dajie, Beijing",
+          "is_positive": false,
+          "caption": "Wangfujing Dajie, Beijing. Wangfujing Dajie, Beijing Pedestrian-only portion of Wangfujing Dajie, in Beijing, PRC near the Wangfujing metro stop.Left : Wangfujing, Department store",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wangfujing_Dajie%2C_Beijing.JPG/800px-Wangfujing_Dajie%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 15,
+          "title": "Donghuamen Night Market",
+          "is_positive": false,
+          "caption": "Donghuamen Night Market. Donghuamen Night Market Donghuamen Night Market is a collection of food stalls containing a wide array of unusual delicacies from around China. It is found in Beijng, China",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Donghuamen_Night_Market.JPG/450px-Donghuamen_Night_Market.JPG"
+        },
+        {
+          "page_id": 1,
+          "title": "Wangfujing street, Beijing",
+          "is_positive": true,
+          "caption": "Wangfujing street, Beijing",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wangfujing_street%2C_Beijing.JPG/800px-Wangfujing_street%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 4,
+          "title": "Beijing apm, Wangfujing, 2008-07-14",
+          "is_positive": false,
+          "caption": "Beijing apm, Wangfujing, 2008-07-14. Beijing apm, Wangfujing, 2008-07-14 Beijing apm, a shopping mall at Wangfujing, Beijing, China",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Beijing_apm%2C_Wangfujing%2C_2008-07-14.jpg/800px-Beijing_apm%2C_Wangfujing%2C_2008-07-14.jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "BJ 北京 Beijing 王府井大街 Wangfujing Street Department Store Building facade Cartier shop sign Aug-2010",
+          "is_positive": false,
+          "caption": "BJ 北京 Beijing 王府井大街 Wangfujing Street Department Store Building facade Cartier shop sign Aug-2010. BJ 北京 Beijing 王府井大街 Wangfujing Street Department Store Building facade Cartier shop sign Aug-2010 zh:北京市東城區王府井王府井大街zh:行人專區",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/BJ_%E5%8C%97%E4%BA%AC_Beijing_%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%A4%A7%E8%A1%97_Wangfujing_Street_Department_Store_Building_facade_Cartier_shop_sign_Aug-2010.JPG/800px-BJ_%E5%8C%97%E4%BA%AC_Beijing_%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%A4%A7%E8%A1%97_Wangfujing_Street_Department_Store_Building_facade_Cartier_shop_sign_Aug-2010.JPG"
+        },
+        {
+          "page_id": 11,
+          "title": "Portlaoise Main Street 2010 09 01",
+          "is_positive": false,
+          "caption": "Portlaoise Main Street 2010 09 01. Portlaoise Main Street 2010 09 01 Main Street of Portlaoise, looking north-east.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Portlaoise_Main_Street_2010_09_01.jpg/800px-Portlaoise_Main_Street_2010_09_01.jpg"
+        }
+      ]
+    },
+    "images_only": {
+      "predicted_type": "image",
+      "total_cost": 431,
+      "docs": [
+        {
+          "page_id": 3,
+          "title": "Wangfujing",
+          "is_positive": false,
+          "text": "Wangfujing. The street was also previously known as Morrison Street in English, after the Australian journalist George Ernest Morrison. Wangfujing is also one of the traditional downtown areas of Beijing, along with Liulichang."
+        },
+        {
+          "page_id": 5,
+          "title": "Beijing Mall",
+          "is_positive": false,
+          "text": "Beijing Mall. New Yansha Golden Street shopping mall') is a shopping mall at Wangfujing in Beijing, China, using the Phase II building of Beijing Hotel at 301 Wangfujing Street."
+        },
+        {
+          "page_id": 15,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. Large cities (such as state capitals) tend to forgo the use of \"Main Street\" or \"Main Road\" altogether, as commercial or transport activity may be concentrated along more than one street."
+        },
+        {
+          "page_id": 2,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. Many small Canadian cities and towns have a thoroughfare named Main Street (or, in French, Rue principale); in other cases, the main street of the community has a name particular to that community. The phrase \"a town where the main street is still called Main Street\" is occasionally used as being synonymous with small-town values."
+        },
+        {
+          "page_id": 7,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. The phrase \"a town where the main street is still called Main Street\" is occasionally used as being synonymous with small-town values."
+        },
+        {
+          "page_id": 11,
+          "title": "NBA Store",
+          "is_positive": false,
+          "text": "NBA Store. In 2006, it was reported that the NBA was planning to open its first store in Beijing, China (on Wangfujing Street) or Shanghai, China."
+        },
+        {
+          "page_id": 4,
+          "title": "Wangfujing station",
+          "is_positive": false,
+          "text": "Wangfujing station. Wangfujing Station (Chinese: 王府井站; pinyin: Wángfǔjǐng Zhàn) is a station on Line 1 of the Beijing Subway. The main exit is at the south end of Wangfujing shopping street."
+        },
+        {
+          "page_id": 12,
+          "title": "St. Joseph's Church, Beijing",
+          "is_positive": false,
+          "text": "St. Joseph's Church, Beijing. How to get there: take Beijing metro line no. 1 to Wangfujing station. Walk north along Wangfujing Street for 10 minutes: church is on your right."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 2,
+          "title": "Old Main Street Aberdeen 201508",
+          "is_positive": true,
+          "caption": "Old Main Street Aberdeen 201508",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Old_Main_Street_Aberdeen_201508.jpg/800px-Old_Main_Street_Aberdeen_201508.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Main Street in Port Jefferson, NY",
+          "is_positive": false,
+          "caption": "Main Street in Port Jefferson, NY. Main Street in Port Jefferson, NY View of Main Street in Port Jefferson, New York",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Main_Street_in_Port_Jefferson%2C_NY.jpg/800px-Main_Street_in_Port_Jefferson%2C_NY.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Wangfujing street, Beijing",
+          "is_positive": true,
+          "caption": "Wangfujing street, Beijing",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wangfujing_street%2C_Beijing.JPG/800px-Wangfujing_street%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 6,
+          "title": "Wangfujing Dajie, Beijing",
+          "is_positive": false,
+          "caption": "Wangfujing Dajie, Beijing. Wangfujing Dajie, Beijing Pedestrian-only portion of Wangfujing Dajie, in Beijing, PRC near the Wangfujing metro stop.Left : Wangfujing, Department store",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wangfujing_Dajie%2C_Beijing.JPG/800px-Wangfujing_Dajie%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 15,
+          "title": "Donghuamen Night Market",
+          "is_positive": false,
+          "caption": "Donghuamen Night Market. Donghuamen Night Market Donghuamen Night Market is a collection of food stalls containing a wide array of unusual delicacies from around China. It is found in Beijng, China",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Donghuamen_Night_Market.JPG/450px-Donghuamen_Night_Market.JPG"
+        }
+      ]
+    },
+    "fixed_budget_full": {
+      "predicted_type": "multimodal",
+      "total_cost": 236,
+      "docs": [
+        {
+          "page_id": 3,
+          "title": "Wangfujing",
+          "is_positive": false,
+          "text": "Wangfujing. The street was also previously known as Morrison Street in English, after the Australian journalist George Ernest Morrison. Wangfujing is also one of the traditional downtown areas of Beijing, along with Liulichang."
+        },
+        {
+          "page_id": 5,
+          "title": "Beijing Mall",
+          "is_positive": false,
+          "text": "Beijing Mall. New Yansha Golden Street shopping mall') is a shopping mall at Wangfujing in Beijing, China, using the Phase II building of Beijing Hotel at 301 Wangfujing Street."
+        },
+        {
+          "page_id": 7,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. The phrase \"a town where the main street is still called Main Street\" is occasionally used as being synonymous with small-town values."
+        },
+        {
+          "page_id": 15,
+          "title": "Main Street",
+          "is_positive": false,
+          "text": "Main Street. Large cities (such as state capitals) tend to forgo the use of \"Main Street\" or \"Main Road\" altogether, as commercial or transport activity may be concentrated along more than one street."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 2,
+          "title": "Old Main Street Aberdeen 201508",
+          "is_positive": true,
+          "caption": "Old Main Street Aberdeen 201508",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Old_Main_Street_Aberdeen_201508.jpg/800px-Old_Main_Street_Aberdeen_201508.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Main Street in Port Jefferson, NY",
+          "is_positive": false,
+          "caption": "Main Street in Port Jefferson, NY. Main Street in Port Jefferson, NY View of Main Street in Port Jefferson, New York",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Main_Street_in_Port_Jefferson%2C_NY.jpg/800px-Main_Street_in_Port_Jefferson%2C_NY.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Wangfujing street, Beijing",
+          "is_positive": true,
+          "caption": "Wangfujing street, Beijing",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wangfujing_street%2C_Beijing.JPG/800px-Wangfujing_street%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 6,
+          "title": "Wangfujing Dajie, Beijing",
+          "is_positive": false,
+          "caption": "Wangfujing Dajie, Beijing. Wangfujing Dajie, Beijing Pedestrian-only portion of Wangfujing Dajie, in Beijing, PRC near the Wangfujing metro stop.Left : Wangfujing, Department store",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wangfujing_Dajie%2C_Beijing.JPG/800px-Wangfujing_Dajie%2C_Beijing.JPG"
+        }
+      ]
+    },
+    "dynamic_no_cross_dedup": {
+      "predicted_type": "image",
+      "total_cost": 226,
+      "docs": [
+        {
+          "page_id": 3,
+          "title": "Wangfujing",
+          "is_positive": false,
+          "text": "Wangfujing. The street was also previously known as Morrison Street in English, after the Australian journalist George Ernest Morrison. Wangfujing is also one of the traditional downtown areas of Beijing, along with Liulichang."
+        },
+        {
+          "page_id": 5,
+          "title": "Beijing Mall",
+          "is_positive": false,
+          "text": "Beijing Mall. New Yansha Golden Street shopping mall') is a shopping mall at Wangfujing in Beijing, China, using the Phase II building of Beijing Hotel at 301 Wangfujing Street."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 2,
+          "title": "Old Main Street Aberdeen 201508",
+          "is_positive": true,
+          "caption": "Old Main Street Aberdeen 201508",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Old_Main_Street_Aberdeen_201508.jpg/800px-Old_Main_Street_Aberdeen_201508.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Main Street in Port Jefferson, NY",
+          "is_positive": false,
+          "caption": "Main Street in Port Jefferson, NY. Main Street in Port Jefferson, NY View of Main Street in Port Jefferson, New York",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Main_Street_in_Port_Jefferson%2C_NY.jpg/800px-Main_Street_in_Port_Jefferson%2C_NY.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Wangfujing street, Beijing",
+          "is_positive": true,
+          "caption": "Wangfujing street, Beijing",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wangfujing_street%2C_Beijing.JPG/800px-Wangfujing_street%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 6,
+          "title": "Wangfujing Dajie, Beijing",
+          "is_positive": false,
+          "caption": "Wangfujing Dajie, Beijing. Wangfujing Dajie, Beijing Pedestrian-only portion of Wangfujing Dajie, in Beijing, PRC near the Wangfujing metro stop.Left : Wangfujing, Department store",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wangfujing_Dajie%2C_Beijing.JPG/800px-Wangfujing_Dajie%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 15,
+          "title": "Donghuamen Night Market",
+          "is_positive": false,
+          "caption": "Donghuamen Night Market. Donghuamen Night Market Donghuamen Night Market is a collection of food stalls containing a wide array of unusual delicacies from around China. It is found in Beijng, China",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Donghuamen_Night_Market.JPG/450px-Donghuamen_Night_Market.JPG"
+        }
+      ]
+    },
+    "dynamic_full": {
+      "predicted_type": "image",
+      "total_cost": 226,
+      "docs": [
+        {
+          "page_id": 3,
+          "title": "Wangfujing",
+          "is_positive": false,
+          "text": "Wangfujing. The street was also previously known as Morrison Street in English, after the Australian journalist George Ernest Morrison. Wangfujing is also one of the traditional downtown areas of Beijing, along with Liulichang."
+        },
+        {
+          "page_id": 5,
+          "title": "Beijing Mall",
+          "is_positive": false,
+          "text": "Beijing Mall. New Yansha Golden Street shopping mall') is a shopping mall at Wangfujing in Beijing, China, using the Phase II building of Beijing Hotel at 301 Wangfujing Street."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 2,
+          "title": "Old Main Street Aberdeen 201508",
+          "is_positive": true,
+          "caption": "Old Main Street Aberdeen 201508",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Old_Main_Street_Aberdeen_201508.jpg/800px-Old_Main_Street_Aberdeen_201508.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Main Street in Port Jefferson, NY",
+          "is_positive": false,
+          "caption": "Main Street in Port Jefferson, NY. Main Street in Port Jefferson, NY View of Main Street in Port Jefferson, New York",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Main_Street_in_Port_Jefferson%2C_NY.jpg/800px-Main_Street_in_Port_Jefferson%2C_NY.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Wangfujing street, Beijing",
+          "is_positive": true,
+          "caption": "Wangfujing street, Beijing",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Wangfujing_street%2C_Beijing.JPG/800px-Wangfujing_street%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 6,
+          "title": "Wangfujing Dajie, Beijing",
+          "is_positive": false,
+          "caption": "Wangfujing Dajie, Beijing. Wangfujing Dajie, Beijing Pedestrian-only portion of Wangfujing Dajie, in Beijing, PRC near the Wangfujing metro stop.Left : Wangfujing, Department store",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wangfujing_Dajie%2C_Beijing.JPG/800px-Wangfujing_Dajie%2C_Beijing.JPG"
+        },
+        {
+          "page_id": 15,
+          "title": "Donghuamen Night Market",
+          "is_positive": false,
+          "caption": "Donghuamen Night Market. Donghuamen Night Market Donghuamen Night Market is a collection of food stalls containing a wide array of unusual delicacies from around China. It is found in Beijng, China",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Donghuamen_Night_Market.JPG/450px-Donghuamen_Night_Market.JPG"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+Q: Is Old Main Street in Aberdeen as wide as Wangfujing street in Beijing?
+A: Old Main Street in Aberdeen isn't as wide as Wangfujing street in Beijing.
+
+[no_compression] type=n/a cost=540
+docs kept: [3, 5, 15, 2, 7, 11, 4, 12]
+images kept: [2, 9, 6, 15, 1, 4, 5, 11]
+
+[docs_only] type=image cost=540
+docs kept: [3, 5, 7, 15, 11, 12, 4, 2]
+images kept: [2, 9, 6, 15, 1, 4, 5, 11]
+
+[images_only] type=image cost=540
+docs kept: [3, 5, 15, 2, 7, 11, 4, 12]
+images kept: [2, 9, 1, 6, 15, 4, 5, 11]
+
+[fixed_budget_full] type=multimodal cost=373
+docs kept: [3, 5, 7, 15, 11, 12]
+images kept: [2, 9, 1, 6, 15, 4]
+
+[dynamic_no_cross_dedup] type=image cost=392
+docs kept: [3, 5, 7, 15]
+images kept: [2, 9, 1, 6, 15, 4, 5, 11]
+
+[dynamic_full] type=image cost=392
+docs kept: [3, 5, 7, 15]
+images kept: [2, 9, 1, 6, 15, 4, 5, 11]

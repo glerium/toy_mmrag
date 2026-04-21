@@ -1,0 +1,26 @@
+Q: What can be found in hydrolyzed proteins such as yeast extract that exists in three optically isomeric forms?
+A: Glutamic acid
+
+[no_compression] type=n/a cost=533
+docs kept: [1, 2, 12, 4, 7, 8, 18, 6]
+images kept: [4, 5, 2, 3, 1]
+
+[docs_only] type=text cost=347
+docs kept: [1, 2, 7, 12]
+images kept: [4, 5, 2, 3, 1]
+
+[images_only] type=text cost=506
+docs kept: [1, 2, 12, 4, 7, 8, 18, 6]
+images kept: [5, 4, 2, 1]
+
+[fixed_budget_full] type=multimodal cost=196
+docs kept: [1, 2]
+images kept: [5, 4, 2]
+
+[dynamic_no_cross_dedup] type=text cost=209
+docs kept: [1, 2, 7, 12]
+images kept: [5, 2]
+
+[dynamic_full] type=text cost=178
+docs kept: [1, 2, 7, 12]
+images kept: [2]

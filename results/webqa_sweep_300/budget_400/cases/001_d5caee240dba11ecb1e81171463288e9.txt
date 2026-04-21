@@ -1,0 +1,26 @@
+Q: Which is shorter: the statue of Athena in Flensburg or the brown bench nearby the statue of Athena?
+A: The brown bench nearby the statue of Athena is shorter.
+
+[no_compression] type=n/a cost=620
+docs kept: [2, 4, 15, 16, 12, 1, 6, 13]
+images kept: [6, 1, 16, 12, 14, 7, 9, 2]
+
+[docs_only] type=image cost=568
+docs kept: [2, 4, 15, 16, 12, 1, 13]
+images kept: [6, 1, 16, 12, 14, 7, 9, 2]
+
+[images_only] type=image cost=577
+docs kept: [2, 4, 15, 16, 12, 1, 6, 13]
+images kept: [6, 1, 16, 12, 7, 14, 9]
+
+[fixed_budget_full] type=multimodal cost=385
+docs kept: [2, 4, 15, 16, 13]
+images kept: [6, 1, 16, 12, 7]
+
+[dynamic_no_cross_dedup] type=image cost=345
+docs kept: [2, 4]
+images kept: [6, 1, 16, 12, 7, 14, 9]
+
+[dynamic_full] type=image cost=345
+docs kept: [2, 4]
+images kept: [6, 1, 16, 12, 7, 14, 9]

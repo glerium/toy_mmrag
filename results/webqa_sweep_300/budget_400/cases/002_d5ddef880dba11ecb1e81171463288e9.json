@@ -1,0 +1,458 @@
+{
+  "guid": "d5ddef880dba11ecb1e81171463288e9",
+  "query": "What can be found in hydrolyzed proteins such as yeast extract that exists in three optically isomeric forms?",
+  "answers": [
+    "Glutamic acid"
+  ],
+  "query_category": "text",
+  "gold_doc_pages": [
+    1,
+    2
+  ],
+  "gold_image_pages": [],
+  "methods": {
+    "no_compression": {
+      "predicted_type": "n/a",
+      "total_cost": 533,
+      "docs": [
+        {
+          "page_id": 1,
+          "title": "Glutamic acid - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamic acid - Wikipedia. Glutamic acid exists in three optically isomeric forms; the dextrorotatory L-form is usually obtained by hydrolysis of gluten or from the waste waters of beet-sugar manufacture or by fermentation. Its molecular structure could be idealized as HOOC-CH ( NH"
+        },
+        {
+          "page_id": 2,
+          "title": "Glutamate flavoring - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamate flavoring - Wikipedia. Glutamic acid and glutamates are natural constituents of many fermented or aged foods, including soy sauce, fermented bean paste, and cheese. They can also be found in hydrolyzed proteins such as yeast extract. The sodium salt of glutamic acid, monosodium glutamate (MSG), is manufactured on a large scale and widely used in the food industry ."
+        },
+        {
+          "page_id": 12,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Short proteins can also be synthesized chemically by a family of methods known as peptide synthesis, which rely on organic synthesis techniques such as chemical ligation to produce peptides in high yield."
+        },
+        {
+          "page_id": 4,
+          "title": "Amino acid",
+          "is_positive": false,
+          "text": "Amino acid. Such modifications can also determine the localization of the protein, e.g., the addition of long hydrophobic groups can cause a protein to bind to a phospholipid membrane. Some non-proteinogenic amino acids are not found in proteins."
+        },
+        {
+          "page_id": 7,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Proteins can be informally divided into three main classes, which correlate with typical tertiary structures: globular proteins, fibrous proteins, and membrane proteins."
+        },
+        {
+          "page_id": 8,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "text": "Yeast extract. Bovril (Ireland and the United Kingdom) switched from beef extract to yeast extract for 2005 and most of 2006, but later switched back. Yeast extract is produced commercially by heating a suspension of yeast; the enzymes in the yeast cell then degrade the cell wall."
+        },
+        {
+          "page_id": 18,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Proteins also have structural or mechanical functions, such as actin and myosin in muscle and the proteins in the cytoskeleton, which form a system of scaffolding that maintains cell shape. Other proteins are important in cell signaling, immune responses, cell adhesion, and the cell cycle."
+        },
+        {
+          "page_id": 6,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Genes encoded in DNA are first transcribed into pre-messenger RNA (mRNA) by proteins such as RNA polymerase. Most organisms then process the pre-mRNA (also known as a primary transcript) using various forms of Post-transcriptional modification to form the mature mRNA, which is then used as a template for protein synthesis by the ribosome."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 4,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "caption": "Yeast extract. Yeast extract is a common ingredient in commercially prepared soups (canned, frozen, or deli).[1][2] It is a flavor enhancer like monosodium glutamate (MSG).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Soup_au_Pistou.jpg/763px-Soup_au_Pistou.jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Protein",
+          "is_positive": false,
+          "caption": "Protein. Proteins in different cellular compartments and structures tagged with green fluorescent protein (here, white)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Localisations02eng.jpg/455px-Localisations02eng.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Nutritional yeast flakes",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hefeflocken_Naturata.jpg/716px-Hefeflocken_Naturata.jpg"
+        },
+        {
+          "page_id": 3,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Some theatres offer visitors nutritional yeast for popcorn seasoning.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Popcorn_with_Nutritional_yeast.jpg/800px-Popcorn_with_Nutritional_yeast.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Protein",
+          "is_positive": false,
+          "caption": "Protein. Three possible representations of the three-dimensional structure of the protein triose phosphate isomerase. Left: All-atom representation colored by atom type. Middle: Simplified representation illustrating the backbone conformation, colored by secondary structure. Right: Solvent-accessible surface representation colored by residue type (acidic residues red, basic residues blue, polar residues green, nonpolar residues white).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Proteinviews-1tim.png"
+        }
+      ]
+    },
+    "docs_only": {
+      "predicted_type": "text",
+      "total_cost": 433,
+      "docs": [
+        {
+          "page_id": 1,
+          "title": "Glutamic acid - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamic acid - Wikipedia. Glutamic acid exists in three optically isomeric forms; the dextrorotatory L-form is usually obtained by hydrolysis of gluten or from the waste waters of beet-sugar manufacture or by fermentation. Its molecular structure could be idealized as HOOC-CH ( NH"
+        },
+        {
+          "page_id": 2,
+          "title": "Glutamate flavoring - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamate flavoring - Wikipedia. Glutamic acid and glutamates are natural constituents of many fermented or aged foods, including soy sauce, fermented bean paste, and cheese. They can also be found in hydrolyzed proteins such as yeast extract. The sodium salt of glutamic acid, monosodium glutamate (MSG), is manufactured on a large scale and widely used in the food industry ."
+        },
+        {
+          "page_id": 7,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Proteins can be informally divided into three main classes, which correlate with typical tertiary structures: globular proteins, fibrous proteins, and membrane proteins."
+        },
+        {
+          "page_id": 12,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Short proteins can also be synthesized chemically by a family of methods known as peptide synthesis, which rely on organic synthesis techniques such as chemical ligation to produce peptides in high yield."
+        },
+        {
+          "page_id": 4,
+          "title": "Amino acid",
+          "is_positive": false,
+          "text": "Amino acid. Such modifications can also determine the localization of the protein, e.g., the addition of long hydrophobic groups can cause a protein to bind to a phospholipid membrane. Some non-proteinogenic amino acids are not found in proteins."
+        },
+        {
+          "page_id": 8,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "text": "Yeast extract. Bovril (Ireland and the United Kingdom) switched from beef extract to yeast extract for 2005 and most of 2006, but later switched back. Yeast extract is produced commercially by heating a suspension of yeast; the enzymes in the yeast cell then degrade the cell wall."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 4,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "caption": "Yeast extract. Yeast extract is a common ingredient in commercially prepared soups (canned, frozen, or deli).[1][2] It is a flavor enhancer like monosodium glutamate (MSG).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Soup_au_Pistou.jpg/763px-Soup_au_Pistou.jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Protein",
+          "is_positive": false,
+          "caption": "Protein. Proteins in different cellular compartments and structures tagged with green fluorescent protein (here, white)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Localisations02eng.jpg/455px-Localisations02eng.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Nutritional yeast flakes",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hefeflocken_Naturata.jpg/716px-Hefeflocken_Naturata.jpg"
+        },
+        {
+          "page_id": 3,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Some theatres offer visitors nutritional yeast for popcorn seasoning.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Popcorn_with_Nutritional_yeast.jpg/800px-Popcorn_with_Nutritional_yeast.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Protein",
+          "is_positive": false,
+          "caption": "Protein. Three possible representations of the three-dimensional structure of the protein triose phosphate isomerase. Left: All-atom representation colored by atom type. Middle: Simplified representation illustrating the backbone conformation, colored by secondary structure. Right: Solvent-accessible surface representation colored by residue type (acidic residues red, basic residues blue, polar residues green, nonpolar residues white).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Proteinviews-1tim.png"
+        }
+      ]
+    },
+    "images_only": {
+      "predicted_type": "text",
+      "total_cost": 533,
+      "docs": [
+        {
+          "page_id": 1,
+          "title": "Glutamic acid - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamic acid - Wikipedia. Glutamic acid exists in three optically isomeric forms; the dextrorotatory L-form is usually obtained by hydrolysis of gluten or from the waste waters of beet-sugar manufacture or by fermentation. Its molecular structure could be idealized as HOOC-CH ( NH"
+        },
+        {
+          "page_id": 2,
+          "title": "Glutamate flavoring - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamate flavoring - Wikipedia. Glutamic acid and glutamates are natural constituents of many fermented or aged foods, including soy sauce, fermented bean paste, and cheese. They can also be found in hydrolyzed proteins such as yeast extract. The sodium salt of glutamic acid, monosodium glutamate (MSG), is manufactured on a large scale and widely used in the food industry ."
+        },
+        {
+          "page_id": 12,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Short proteins can also be synthesized chemically by a family of methods known as peptide synthesis, which rely on organic synthesis techniques such as chemical ligation to produce peptides in high yield."
+        },
+        {
+          "page_id": 4,
+          "title": "Amino acid",
+          "is_positive": false,
+          "text": "Amino acid. Such modifications can also determine the localization of the protein, e.g., the addition of long hydrophobic groups can cause a protein to bind to a phospholipid membrane. Some non-proteinogenic amino acids are not found in proteins."
+        },
+        {
+          "page_id": 7,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Proteins can be informally divided into three main classes, which correlate with typical tertiary structures: globular proteins, fibrous proteins, and membrane proteins."
+        },
+        {
+          "page_id": 8,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "text": "Yeast extract. Bovril (Ireland and the United Kingdom) switched from beef extract to yeast extract for 2005 and most of 2006, but later switched back. Yeast extract is produced commercially by heating a suspension of yeast; the enzymes in the yeast cell then degrade the cell wall."
+        },
+        {
+          "page_id": 18,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Proteins also have structural or mechanical functions, such as actin and myosin in muscle and the proteins in the cytoskeleton, which form a system of scaffolding that maintains cell shape. Other proteins are important in cell signaling, immune responses, cell adhesion, and the cell cycle."
+        },
+        {
+          "page_id": 6,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Genes encoded in DNA are first transcribed into pre-messenger RNA (mRNA) by proteins such as RNA polymerase. Most organisms then process the pre-mRNA (also known as a primary transcript) using various forms of Post-transcriptional modification to form the mature mRNA, which is then used as a template for protein synthesis by the ribosome."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 5,
+          "title": "Protein",
+          "is_positive": false,
+          "caption": "Protein. Proteins in different cellular compartments and structures tagged with green fluorescent protein (here, white)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Localisations02eng.jpg/455px-Localisations02eng.jpg"
+        },
+        {
+          "page_id": 4,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "caption": "Yeast extract. Yeast extract is a common ingredient in commercially prepared soups (canned, frozen, or deli).[1][2] It is a flavor enhancer like monosodium glutamate (MSG).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Soup_au_Pistou.jpg/763px-Soup_au_Pistou.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Nutritional yeast flakes",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hefeflocken_Naturata.jpg/716px-Hefeflocken_Naturata.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Protein",
+          "is_positive": false,
+          "caption": "Protein. Three possible representations of the three-dimensional structure of the protein triose phosphate isomerase. Left: All-atom representation colored by atom type. Middle: Simplified representation illustrating the backbone conformation, colored by secondary structure. Right: Solvent-accessible surface representation colored by residue type (acidic residues red, basic residues blue, polar residues green, nonpolar residues white).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Proteinviews-1tim.png"
+        },
+        {
+          "page_id": 3,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Some theatres offer visitors nutritional yeast for popcorn seasoning.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Popcorn_with_Nutritional_yeast.jpg/800px-Popcorn_with_Nutritional_yeast.jpg"
+        }
+      ]
+    },
+    "fixed_budget_full": {
+      "predicted_type": "multimodal",
+      "total_cost": 355,
+      "docs": [
+        {
+          "page_id": 1,
+          "title": "Glutamic acid - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamic acid - Wikipedia. Glutamic acid exists in three optically isomeric forms; the dextrorotatory L-form is usually obtained by hydrolysis of gluten or from the waste waters of beet-sugar manufacture or by fermentation. Its molecular structure could be idealized as HOOC-CH ( NH"
+        },
+        {
+          "page_id": 2,
+          "title": "Glutamate flavoring - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamate flavoring - Wikipedia. Glutamic acid and glutamates are natural constituents of many fermented or aged foods, including soy sauce, fermented bean paste, and cheese. They can also be found in hydrolyzed proteins such as yeast extract. The sodium salt of glutamic acid, monosodium glutamate (MSG), is manufactured on a large scale and widely used in the food industry ."
+        },
+        {
+          "page_id": 7,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Proteins can be informally divided into three main classes, which correlate with typical tertiary structures: globular proteins, fibrous proteins, and membrane proteins."
+        },
+        {
+          "page_id": 12,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Short proteins can also be synthesized chemically by a family of methods known as peptide synthesis, which rely on organic synthesis techniques such as chemical ligation to produce peptides in high yield."
+        },
+        {
+          "page_id": 4,
+          "title": "Amino acid",
+          "is_positive": false,
+          "text": "Amino acid. Such modifications can also determine the localization of the protein, e.g., the addition of long hydrophobic groups can cause a protein to bind to a phospholipid membrane. Some non-proteinogenic amino acids are not found in proteins."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 4,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "caption": "Yeast extract. Yeast extract is a common ingredient in commercially prepared soups (canned, frozen, or deli).[1][2] It is a flavor enhancer like monosodium glutamate (MSG).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Soup_au_Pistou.jpg/763px-Soup_au_Pistou.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Nutritional yeast flakes",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hefeflocken_Naturata.jpg/716px-Hefeflocken_Naturata.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Protein",
+          "is_positive": false,
+          "caption": "Protein. Three possible representations of the three-dimensional structure of the protein triose phosphate isomerase. Left: All-atom representation colored by atom type. Middle: Simplified representation illustrating the backbone conformation, colored by secondary structure. Right: Solvent-accessible surface representation colored by residue type (acidic residues red, basic residues blue, polar residues green, nonpolar residues white).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Proteinviews-1tim.png"
+        },
+        {
+          "page_id": 3,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Some theatres offer visitors nutritional yeast for popcorn seasoning.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Popcorn_with_Nutritional_yeast.jpg/800px-Popcorn_with_Nutritional_yeast.jpg"
+        }
+      ]
+    },
+    "dynamic_no_cross_dedup": {
+      "predicted_type": "text",
+      "total_cost": 338,
+      "docs": [
+        {
+          "page_id": 1,
+          "title": "Glutamic acid - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamic acid - Wikipedia. Glutamic acid exists in three optically isomeric forms; the dextrorotatory L-form is usually obtained by hydrolysis of gluten or from the waste waters of beet-sugar manufacture or by fermentation. Its molecular structure could be idealized as HOOC-CH ( NH"
+        },
+        {
+          "page_id": 2,
+          "title": "Glutamate flavoring - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamate flavoring - Wikipedia. Glutamic acid and glutamates are natural constituents of many fermented or aged foods, including soy sauce, fermented bean paste, and cheese. They can also be found in hydrolyzed proteins such as yeast extract. The sodium salt of glutamic acid, monosodium glutamate (MSG), is manufactured on a large scale and widely used in the food industry ."
+        },
+        {
+          "page_id": 7,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Proteins can be informally divided into three main classes, which correlate with typical tertiary structures: globular proteins, fibrous proteins, and membrane proteins."
+        },
+        {
+          "page_id": 12,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Short proteins can also be synthesized chemically by a family of methods known as peptide synthesis, which rely on organic synthesis techniques such as chemical ligation to produce peptides in high yield."
+        },
+        {
+          "page_id": 4,
+          "title": "Amino acid",
+          "is_positive": false,
+          "text": "Amino acid. Such modifications can also determine the localization of the protein, e.g., the addition of long hydrophobic groups can cause a protein to bind to a phospholipid membrane. Some non-proteinogenic amino acids are not found in proteins."
+        },
+        {
+          "page_id": 8,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "text": "Yeast extract. Bovril (Ireland and the United Kingdom) switched from beef extract to yeast extract for 2005 and most of 2006, but later switched back. Yeast extract is produced commercially by heating a suspension of yeast; the enzymes in the yeast cell then degrade the cell wall."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 5,
+          "title": "Protein",
+          "is_positive": false,
+          "caption": "Protein. Proteins in different cellular compartments and structures tagged with green fluorescent protein (here, white)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Localisations02eng.jpg/455px-Localisations02eng.jpg"
+        },
+        {
+          "page_id": 4,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "caption": "Yeast extract. Yeast extract is a common ingredient in commercially prepared soups (canned, frozen, or deli).[1][2] It is a flavor enhancer like monosodium glutamate (MSG).",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Soup_au_Pistou.jpg/763px-Soup_au_Pistou.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Nutritional yeast flakes",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hefeflocken_Naturata.jpg/716px-Hefeflocken_Naturata.jpg"
+        }
+      ]
+    },
+    "dynamic_full": {
+      "predicted_type": "text",
+      "total_cost": 264,
+      "docs": [
+        {
+          "page_id": 1,
+          "title": "Glutamic acid - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamic acid - Wikipedia. Glutamic acid exists in three optically isomeric forms; the dextrorotatory L-form is usually obtained by hydrolysis of gluten or from the waste waters of beet-sugar manufacture or by fermentation. Its molecular structure could be idealized as HOOC-CH ( NH"
+        },
+        {
+          "page_id": 2,
+          "title": "Glutamate flavoring - Wikipedia",
+          "is_positive": true,
+          "text": "Glutamate flavoring - Wikipedia. Glutamic acid and glutamates are natural constituents of many fermented or aged foods, including soy sauce, fermented bean paste, and cheese. They can also be found in hydrolyzed proteins such as yeast extract. The sodium salt of glutamic acid, monosodium glutamate (MSG), is manufactured on a large scale and widely used in the food industry ."
+        },
+        {
+          "page_id": 7,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Proteins can be informally divided into three main classes, which correlate with typical tertiary structures: globular proteins, fibrous proteins, and membrane proteins."
+        },
+        {
+          "page_id": 12,
+          "title": "Protein",
+          "is_positive": false,
+          "text": "Protein. Short proteins can also be synthesized chemically by a family of methods known as peptide synthesis, which rely on organic synthesis techniques such as chemical ligation to produce peptides in high yield."
+        },
+        {
+          "page_id": 4,
+          "title": "Amino acid",
+          "is_positive": false,
+          "text": "Amino acid. Such modifications can also determine the localization of the protein, e.g., the addition of long hydrophobic groups can cause a protein to bind to a phospholipid membrane. Some non-proteinogenic amino acids are not found in proteins."
+        },
+        {
+          "page_id": 8,
+          "title": "Yeast extract",
+          "is_positive": false,
+          "text": "Yeast extract. Bovril (Ireland and the United Kingdom) switched from beef extract to yeast extract for 2005 and most of 2006, but later switched back. Yeast extract is produced commercially by heating a suspension of yeast; the enzymes in the yeast cell then degrade the cell wall."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 2,
+          "title": "Nutritional yeast",
+          "is_positive": false,
+          "caption": "Nutritional yeast. Nutritional yeast flakes",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hefeflocken_Naturata.jpg/716px-Hefeflocken_Naturata.jpg"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "method": "no_compression",
+    "positive_evidence_recall": 0.9133333333333333,
+    "text_positive_recall": 0.8954248366013072,
+    "image_positive_recall": 0.9319727891156463,
+    "avg_prompt_cost": 604.3666666666667,
+    "compression_ratio": 0.0,
+    "avg_docs_kept": 7.88,
+    "avg_images_kept": 7.526666666666666,
+    "budget": 400
+  },
+  {
+    "method": "docs_only",
+    "positive_evidence_recall": 0.88,
+    "text_positive_recall": 0.8300653594771242,
+    "image_positive_recall": 0.9319727891156463,
+    "avg_prompt_cost": 531.7633333333333,
+    "compression_ratio": 0.12013126689096032,
+    "avg_docs_kept": 6.38,
+    "avg_images_kept": 7.526666666666666,
+    "budget": 400
+  },
+  {
+    "method": "images_only",
+    "positive_evidence_recall": 0.9066666666666666,
+    "text_positive_recall": 0.8954248366013072,
+    "image_positive_recall": 0.9183673469387755,
+    "avg_prompt_cost": 568.83,
+    "compression_ratio": 0.058799845568363485,
+    "avg_docs_kept": 7.88,
+    "avg_images_kept": 6.756666666666667,
+    "budget": 400
+  },
+  {
+    "method": "fixed_budget_full",
+    "positive_evidence_recall": 0.7483333333333333,
+    "text_positive_recall": 0.7352941176470589,
+    "image_positive_recall": 0.7619047619047619,
+    "avg_prompt_cost": 345.18333333333334,
+    "compression_ratio": 0.4288511389333186,
+    "avg_docs_kept": 4.61,
+    "avg_images_kept": 4.8566666666666665,
+    "budget": 400
+  },
+  {
+    "method": "dynamic_no_cross_dedup",
+    "positive_evidence_recall": 0.8733333333333333,
+    "text_positive_recall": 0.8300653594771242,
+    "image_positive_recall": 0.9183673469387755,
+    "avg_prompt_cost": 364.68,
+    "compression_ratio": 0.3965914731675032,
+    "avg_docs_kept": 4.6466666666666665,
+    "avg_images_kept": 5.086666666666667,
+    "budget": 400
+  },
+  {
+    "method": "dynamic_full",
+    "positive_evidence_recall": 0.8733333333333333,
+    "text_positive_recall": 0.8300653594771242,
+    "image_positive_recall": 0.9183673469387755,
+    "avg_prompt_cost": 348.16333333333336,
+    "compression_ratio": 0.42392035739892997,
+    "avg_docs_kept": 4.536666666666667,
+    "avg_images_kept": 4.706666666666667,
+    "budget": 400
+  }
+]

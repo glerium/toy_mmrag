@@ -1,0 +1,491 @@
+{
+  "guid": "d5d662fe0dba11ecb1e81171463288e9",
+  "query": "What is the Catholic's papal ferula and the Georgian Bolnisi cross considered as?",
+  "answers": [
+    "They are church items or symbols."
+  ],
+  "query_category": "text",
+  "gold_doc_pages": [
+    1,
+    2
+  ],
+  "gold_image_pages": [],
+  "methods": {
+    "no_compression": {
+      "predicted_type": "n/a",
+      "total_cost": 605,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Bolnisi cross - Wikipedia",
+          "is_positive": true,
+          "text": "Bolnisi cross - Wikipedia. The \"Bolnisi cross\" appears in the center of the inscriptions. The Bolnisi cross ( Georgian: ბოლნისის ჯვარი bolnisis ǰvari) is a cross symbol, taken from a 5th-century ornament at the Bolnisi Sioni church, which came to be used as a national symbol of Georgia ."
+        },
+        {
+          "page_id": 1,
+          "title": "Papal ferula - Wikipedia",
+          "is_positive": true,
+          "text": "Papal ferula - Wikipedia. The papal ferula (from Latin ferula, 'rod') is the pastoral staff used in the Catholic Church by the pope. It is a rod with a knob on top surmounted by a cross. It differs from a crosier, the staff carried by other bishops of Latin-rite churches, which is curved or bent at the top in the style of a shepherd's crook ."
+        },
+        {
+          "page_id": 12,
+          "title": "Saint George's Cross",
+          "is_positive": false,
+          "text": "Saint George's Cross. In heraldry, Saint George's Cross, also called the Cross of Saint George, is a red cross on a white background, which from the Late Middle Ages became associated with Saint George, the military saint, often depicted as a crusader."
+        },
+        {
+          "page_id": 6,
+          "title": "Grapevine cross",
+          "is_positive": false,
+          "text": "Grapevine cross. From there, the Georgian bishop Timothy brought the cross to the émigré Georgian prince Bakar, residing in Moscow and then in Lyskovo."
+        },
+        {
+          "page_id": 18,
+          "title": "Cross pattée",
+          "is_positive": false,
+          "text": "Cross pattée. Numerous orders, decorations, and medals of Canada are designed with a cross pattée, including the nation's highest civilian honour, the Order of Merit and the Victoria Cross of Canada the highest military honour that is derived from that of the British original Victoria Cross."
+        },
+        {
+          "page_id": 7,
+          "title": "Christian cross variants",
+          "is_positive": false,
+          "text": "Christian cross variants. Roman Catholic, Anglican and Lutheran depictions of the cross are often crucifixes, in order to emphasize that it is Jesus that is important, rather than the cross in isolation."
+        },
+        {
+          "page_id": 8,
+          "title": "Saint George's Cross",
+          "is_positive": false,
+          "text": "Saint George's Cross. In Finland, the Cross pattée is called Yrjön risti, \"George's cross\", while the red cross on a white background is called Pyhän Yrjön risti, \"Saint George's cross\"."
+        },
+        {
+          "page_id": 4,
+          "title": "Papal Mass",
+          "is_positive": false,
+          "text": "Papal Mass. However, much more often, papal Masses in Vatican City take place inside Saint Peter's Basilica. These Masses, with participants from many lands, point to the universality of the Roman Catholic faith."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Bolnisi cross",
+          "is_positive": false,
+          "caption": "Bolnisi cross. Bolnisi inscriptions are second oldest extant samples of the Georgian script. The \"Bolnisi cross\" appears in the center of the inscriptions.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bolnisi_Sioni_-_Georgian_inscription.JPG"
+        },
+        {
+          "page_id": 3,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Pius X in ordinary dress: zucchetto, pectoral cross, cassock, and the papal tabarro, that similar to the ferraiolo",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/PiusX%2C_Bain.jpg/409px-PiusX%2C_Bain.jpg"
+        },
+        {
+          "page_id": 8,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Benedict XVI wearing the papal choir dress: papal mozzetta, rochet, white cassock, pectoral cross and a red embroided stole",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Pope_Benedict_XVI_1.jpg/377px-Pope_Benedict_XVI_1.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Iron Cross",
+          "is_positive": false,
+          "caption": "Iron Cross. Knight's Cross of the Iron Cross",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DE_Band_mit_RK_%281%29.jpg/454px-DE_Band_mit_RK_%281%29.jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Crosier",
+          "is_positive": false,
+          "caption": "Crosier. Pope John Paul II holding the Papal ferula, not a crosier, 5 October 1997",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/PapaJCruz_Brazil.jpg/800px-PapaJCruz_Brazil.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Papal cross",
+          "is_positive": false,
+          "caption": "Papal cross. Papal crossA papal crossRendition of the coat of arms of Pope Pius IX with supporters: two angels, each holding a papal cross.Statue of Pope Sylvester I depicted holding a ferula with a papal cross.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Coat_of_arms_of_pope_Pius_IX_by_John_Woodward.png"
+        },
+        {
+          "page_id": 4,
+          "title": "Bolnisi inscriptions",
+          "is_positive": false,
+          "caption": "Bolnisi inscriptions. Bolnisi inscription #2.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Bolnisi_Sioni_church._Inscription_with_a_cross.jpg/800px-Bolnisi_Sioni_church._Inscription_with_a_cross.jpg"
+        },
+        {
+          "page_id": 13,
+          "title": "Papal Mass",
+          "is_positive": false,
+          "caption": "Papal Mass. Modern papal Mass in São Paulo, Brazil",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/BentoXVI-76-13052007.jpg/800px-BentoXVI-76-13052007.jpg"
+        }
+      ]
+    },
+    "docs_only": {
+      "predicted_type": "text",
+      "total_cost": 478,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Bolnisi cross - Wikipedia",
+          "is_positive": true,
+          "text": "Bolnisi cross - Wikipedia. The \"Bolnisi cross\" appears in the center of the inscriptions. The Bolnisi cross ( Georgian: ბოლნისის ჯვარი bolnisis ǰvari) is a cross symbol, taken from a 5th-century ornament at the Bolnisi Sioni church, which came to be used as a national symbol of Georgia ."
+        },
+        {
+          "page_id": 1,
+          "title": "Papal ferula - Wikipedia",
+          "is_positive": true,
+          "text": "Papal ferula - Wikipedia. The papal ferula (from Latin ferula, 'rod') is the pastoral staff used in the Catholic Church by the pope. It is a rod with a knob on top surmounted by a cross. It differs from a crosier, the staff carried by other bishops of Latin-rite churches, which is curved or bent at the top in the style of a shepherd's crook ."
+        },
+        {
+          "page_id": 6,
+          "title": "Grapevine cross",
+          "is_positive": false,
+          "text": "Grapevine cross. From there, the Georgian bishop Timothy brought the cross to the émigré Georgian prince Bakar, residing in Moscow and then in Lyskovo."
+        },
+        {
+          "page_id": 7,
+          "title": "Christian cross variants",
+          "is_positive": false,
+          "text": "Christian cross variants. Roman Catholic, Anglican and Lutheran depictions of the cross are often crucifixes, in order to emphasize that it is Jesus that is important, rather than the cross in isolation."
+        },
+        {
+          "page_id": 8,
+          "title": "Saint George's Cross",
+          "is_positive": false,
+          "text": "Saint George's Cross. In Finland, the Cross pattée is called Yrjön risti, \"George's cross\", while the red cross on a white background is called Pyhän Yrjön risti, \"Saint George's cross\"."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Bolnisi cross",
+          "is_positive": false,
+          "caption": "Bolnisi cross. Bolnisi inscriptions are second oldest extant samples of the Georgian script. The \"Bolnisi cross\" appears in the center of the inscriptions.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bolnisi_Sioni_-_Georgian_inscription.JPG"
+        },
+        {
+          "page_id": 3,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Pius X in ordinary dress: zucchetto, pectoral cross, cassock, and the papal tabarro, that similar to the ferraiolo",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/PiusX%2C_Bain.jpg/409px-PiusX%2C_Bain.jpg"
+        },
+        {
+          "page_id": 8,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Benedict XVI wearing the papal choir dress: papal mozzetta, rochet, white cassock, pectoral cross and a red embroided stole",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Pope_Benedict_XVI_1.jpg/377px-Pope_Benedict_XVI_1.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Iron Cross",
+          "is_positive": false,
+          "caption": "Iron Cross. Knight's Cross of the Iron Cross",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DE_Band_mit_RK_%281%29.jpg/454px-DE_Band_mit_RK_%281%29.jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Crosier",
+          "is_positive": false,
+          "caption": "Crosier. Pope John Paul II holding the Papal ferula, not a crosier, 5 October 1997",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/PapaJCruz_Brazil.jpg/800px-PapaJCruz_Brazil.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "Papal cross",
+          "is_positive": false,
+          "caption": "Papal cross. Papal crossA papal crossRendition of the coat of arms of Pope Pius IX with supporters: two angels, each holding a papal cross.Statue of Pope Sylvester I depicted holding a ferula with a papal cross.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Coat_of_arms_of_pope_Pius_IX_by_John_Woodward.png"
+        },
+        {
+          "page_id": 4,
+          "title": "Bolnisi inscriptions",
+          "is_positive": false,
+          "caption": "Bolnisi inscriptions. Bolnisi inscription #2.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Bolnisi_Sioni_church._Inscription_with_a_cross.jpg/800px-Bolnisi_Sioni_church._Inscription_with_a_cross.jpg"
+        },
+        {
+          "page_id": 13,
+          "title": "Papal Mass",
+          "is_positive": false,
+          "caption": "Papal Mass. Modern papal Mass in São Paulo, Brazil",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/BentoXVI-76-13052007.jpg/800px-BentoXVI-76-13052007.jpg"
+        }
+      ]
+    },
+    "images_only": {
+      "predicted_type": "text",
+      "total_cost": 552,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Bolnisi cross - Wikipedia",
+          "is_positive": true,
+          "text": "Bolnisi cross - Wikipedia. The \"Bolnisi cross\" appears in the center of the inscriptions. The Bolnisi cross ( Georgian: ბოლნისის ჯვარი bolnisis ǰvari) is a cross symbol, taken from a 5th-century ornament at the Bolnisi Sioni church, which came to be used as a national symbol of Georgia ."
+        },
+        {
+          "page_id": 1,
+          "title": "Papal ferula - Wikipedia",
+          "is_positive": true,
+          "text": "Papal ferula - Wikipedia. The papal ferula (from Latin ferula, 'rod') is the pastoral staff used in the Catholic Church by the pope. It is a rod with a knob on top surmounted by a cross. It differs from a crosier, the staff carried by other bishops of Latin-rite churches, which is curved or bent at the top in the style of a shepherd's crook ."
+        },
+        {
+          "page_id": 12,
+          "title": "Saint George's Cross",
+          "is_positive": false,
+          "text": "Saint George's Cross. In heraldry, Saint George's Cross, also called the Cross of Saint George, is a red cross on a white background, which from the Late Middle Ages became associated with Saint George, the military saint, often depicted as a crusader."
+        },
+        {
+          "page_id": 6,
+          "title": "Grapevine cross",
+          "is_positive": false,
+          "text": "Grapevine cross. From there, the Georgian bishop Timothy brought the cross to the émigré Georgian prince Bakar, residing in Moscow and then in Lyskovo."
+        },
+        {
+          "page_id": 18,
+          "title": "Cross pattée",
+          "is_positive": false,
+          "text": "Cross pattée. Numerous orders, decorations, and medals of Canada are designed with a cross pattée, including the nation's highest civilian honour, the Order of Merit and the Victoria Cross of Canada the highest military honour that is derived from that of the British original Victoria Cross."
+        },
+        {
+          "page_id": 7,
+          "title": "Christian cross variants",
+          "is_positive": false,
+          "text": "Christian cross variants. Roman Catholic, Anglican and Lutheran depictions of the cross are often crucifixes, in order to emphasize that it is Jesus that is important, rather than the cross in isolation."
+        },
+        {
+          "page_id": 8,
+          "title": "Saint George's Cross",
+          "is_positive": false,
+          "text": "Saint George's Cross. In Finland, the Cross pattée is called Yrjön risti, \"George's cross\", while the red cross on a white background is called Pyhän Yrjön risti, \"Saint George's cross\"."
+        },
+        {
+          "page_id": 4,
+          "title": "Papal Mass",
+          "is_positive": false,
+          "text": "Papal Mass. However, much more often, papal Masses in Vatican City take place inside Saint Peter's Basilica. These Masses, with participants from many lands, point to the universality of the Roman Catholic faith."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Bolnisi cross",
+          "is_positive": false,
+          "caption": "Bolnisi cross. Bolnisi inscriptions are second oldest extant samples of the Georgian script. The \"Bolnisi cross\" appears in the center of the inscriptions.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bolnisi_Sioni_-_Georgian_inscription.JPG"
+        },
+        {
+          "page_id": 3,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Pius X in ordinary dress: zucchetto, pectoral cross, cassock, and the papal tabarro, that similar to the ferraiolo",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/PiusX%2C_Bain.jpg/409px-PiusX%2C_Bain.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Iron Cross",
+          "is_positive": false,
+          "caption": "Iron Cross. Knight's Cross of the Iron Cross",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DE_Band_mit_RK_%281%29.jpg/454px-DE_Band_mit_RK_%281%29.jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Crosier",
+          "is_positive": false,
+          "caption": "Crosier. Pope John Paul II holding the Papal ferula, not a crosier, 5 October 1997",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/PapaJCruz_Brazil.jpg/800px-PapaJCruz_Brazil.jpg"
+        },
+        {
+          "page_id": 8,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Benedict XVI wearing the papal choir dress: papal mozzetta, rochet, white cassock, pectoral cross and a red embroided stole",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Pope_Benedict_XVI_1.jpg/377px-Pope_Benedict_XVI_1.jpg"
+        },
+        {
+          "page_id": 4,
+          "title": "Bolnisi inscriptions",
+          "is_positive": false,
+          "caption": "Bolnisi inscriptions. Bolnisi inscription #2.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Bolnisi_Sioni_church._Inscription_with_a_cross.jpg/800px-Bolnisi_Sioni_church._Inscription_with_a_cross.jpg"
+        },
+        {
+          "page_id": 13,
+          "title": "Papal Mass",
+          "is_positive": false,
+          "caption": "Papal Mass. Modern papal Mass in São Paulo, Brazil",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/BentoXVI-76-13052007.jpg/800px-BentoXVI-76-13052007.jpg"
+        }
+      ]
+    },
+    "fixed_budget_full": {
+      "predicted_type": "multimodal",
+      "total_cost": 251,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Bolnisi cross - Wikipedia",
+          "is_positive": true,
+          "text": "Bolnisi cross - Wikipedia. The \"Bolnisi cross\" appears in the center of the inscriptions. The Bolnisi cross ( Georgian: ბოლნისის ჯვარი bolnisis ǰvari) is a cross symbol, taken from a 5th-century ornament at the Bolnisi Sioni church, which came to be used as a national symbol of Georgia ."
+        },
+        {
+          "page_id": 1,
+          "title": "Papal ferula - Wikipedia",
+          "is_positive": true,
+          "text": "Papal ferula - Wikipedia. The papal ferula (from Latin ferula, 'rod') is the pastoral staff used in the Catholic Church by the pope. It is a rod with a knob on top surmounted by a cross. It differs from a crosier, the staff carried by other bishops of Latin-rite churches, which is curved or bent at the top in the style of a shepherd's crook ."
+        },
+        {
+          "page_id": 6,
+          "title": "Grapevine cross",
+          "is_positive": false,
+          "text": "Grapevine cross. From there, the Georgian bishop Timothy brought the cross to the émigré Georgian prince Bakar, residing in Moscow and then in Lyskovo."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 3,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Pius X in ordinary dress: zucchetto, pectoral cross, cassock, and the papal tabarro, that similar to the ferraiolo",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/PiusX%2C_Bain.jpg/409px-PiusX%2C_Bain.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Iron Cross",
+          "is_positive": false,
+          "caption": "Iron Cross. Knight's Cross of the Iron Cross",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DE_Band_mit_RK_%281%29.jpg/454px-DE_Band_mit_RK_%281%29.jpg"
+        },
+        {
+          "page_id": 5,
+          "title": "Crosier",
+          "is_positive": false,
+          "caption": "Crosier. Pope John Paul II holding the Papal ferula, not a crosier, 5 October 1997",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/PapaJCruz_Brazil.jpg/800px-PapaJCruz_Brazil.jpg"
+        },
+        {
+          "page_id": 4,
+          "title": "Bolnisi inscriptions",
+          "is_positive": false,
+          "caption": "Bolnisi inscriptions. Bolnisi inscription #2.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Bolnisi_Sioni_church._Inscription_with_a_cross.jpg/800px-Bolnisi_Sioni_church._Inscription_with_a_cross.jpg"
+        }
+      ]
+    },
+    "dynamic_no_cross_dedup": {
+      "predicted_type": "text",
+      "total_cost": 307,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Bolnisi cross - Wikipedia",
+          "is_positive": true,
+          "text": "Bolnisi cross - Wikipedia. The \"Bolnisi cross\" appears in the center of the inscriptions. The Bolnisi cross ( Georgian: ბოლნისის ჯვარი bolnisis ǰvari) is a cross symbol, taken from a 5th-century ornament at the Bolnisi Sioni church, which came to be used as a national symbol of Georgia ."
+        },
+        {
+          "page_id": 1,
+          "title": "Papal ferula - Wikipedia",
+          "is_positive": true,
+          "text": "Papal ferula - Wikipedia. The papal ferula (from Latin ferula, 'rod') is the pastoral staff used in the Catholic Church by the pope. It is a rod with a knob on top surmounted by a cross. It differs from a crosier, the staff carried by other bishops of Latin-rite churches, which is curved or bent at the top in the style of a shepherd's crook ."
+        },
+        {
+          "page_id": 6,
+          "title": "Grapevine cross",
+          "is_positive": false,
+          "text": "Grapevine cross. From there, the Georgian bishop Timothy brought the cross to the émigré Georgian prince Bakar, residing in Moscow and then in Lyskovo."
+        },
+        {
+          "page_id": 7,
+          "title": "Christian cross variants",
+          "is_positive": false,
+          "text": "Christian cross variants. Roman Catholic, Anglican and Lutheran depictions of the cross are often crucifixes, in order to emphasize that it is Jesus that is important, rather than the cross in isolation."
+        },
+        {
+          "page_id": 8,
+          "title": "Saint George's Cross",
+          "is_positive": false,
+          "text": "Saint George's Cross. In Finland, the Cross pattée is called Yrjön risti, \"George's cross\", while the red cross on a white background is called Pyhän Yrjön risti, \"Saint George's cross\"."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 1,
+          "title": "Bolnisi cross",
+          "is_positive": false,
+          "caption": "Bolnisi cross. Bolnisi inscriptions are second oldest extant samples of the Georgian script. The \"Bolnisi cross\" appears in the center of the inscriptions.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bolnisi_Sioni_-_Georgian_inscription.JPG"
+        },
+        {
+          "page_id": 3,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Pius X in ordinary dress: zucchetto, pectoral cross, cassock, and the papal tabarro, that similar to the ferraiolo",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/PiusX%2C_Bain.jpg/409px-PiusX%2C_Bain.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Iron Cross",
+          "is_positive": false,
+          "caption": "Iron Cross. Knight's Cross of the Iron Cross",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DE_Band_mit_RK_%281%29.jpg/454px-DE_Band_mit_RK_%281%29.jpg"
+        }
+      ]
+    },
+    "dynamic_full": {
+      "predicted_type": "text",
+      "total_cost": 268,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Bolnisi cross - Wikipedia",
+          "is_positive": true,
+          "text": "Bolnisi cross - Wikipedia. The \"Bolnisi cross\" appears in the center of the inscriptions. The Bolnisi cross ( Georgian: ბოლნისის ჯვარი bolnisis ǰvari) is a cross symbol, taken from a 5th-century ornament at the Bolnisi Sioni church, which came to be used as a national symbol of Georgia ."
+        },
+        {
+          "page_id": 1,
+          "title": "Papal ferula - Wikipedia",
+          "is_positive": true,
+          "text": "Papal ferula - Wikipedia. The papal ferula (from Latin ferula, 'rod') is the pastoral staff used in the Catholic Church by the pope. It is a rod with a knob on top surmounted by a cross. It differs from a crosier, the staff carried by other bishops of Latin-rite churches, which is curved or bent at the top in the style of a shepherd's crook ."
+        },
+        {
+          "page_id": 6,
+          "title": "Grapevine cross",
+          "is_positive": false,
+          "text": "Grapevine cross. From there, the Georgian bishop Timothy brought the cross to the émigré Georgian prince Bakar, residing in Moscow and then in Lyskovo."
+        },
+        {
+          "page_id": 7,
+          "title": "Christian cross variants",
+          "is_positive": false,
+          "text": "Christian cross variants. Roman Catholic, Anglican and Lutheran depictions of the cross are often crucifixes, in order to emphasize that it is Jesus that is important, rather than the cross in isolation."
+        },
+        {
+          "page_id": 8,
+          "title": "Saint George's Cross",
+          "is_positive": false,
+          "text": "Saint George's Cross. In Finland, the Cross pattée is called Yrjön risti, \"George's cross\", while the red cross on a white background is called Pyhän Yrjön risti, \"Saint George's cross\"."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 3,
+          "title": "Papal regalia and insignia",
+          "is_positive": false,
+          "caption": "Papal regalia and insignia. Pope Pius X in ordinary dress: zucchetto, pectoral cross, cassock, and the papal tabarro, that similar to the ferraiolo",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/PiusX%2C_Bain.jpg/409px-PiusX%2C_Bain.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Iron Cross",
+          "is_positive": false,
+          "caption": "Iron Cross. Knight's Cross of the Iron Cross",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DE_Band_mit_RK_%281%29.jpg/454px-DE_Band_mit_RK_%281%29.jpg"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "guid": "d5caee240dba11ecb1e81171463288e9",
+  "query": "Which is shorter: the statue of Athena in Flensburg or the brown bench nearby the statue of Athena?",
+  "answers": [
+    "The brown bench nearby the statue of Athena is shorter."
+  ],
+  "query_category": "choose",
+  "gold_doc_pages": [],
+  "gold_image_pages": [
+    1
+  ],
+  "methods": {
+    "no_compression": {
+      "predicted_type": "n/a",
+      "total_cost": 620,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Flensburg",
+          "is_positive": false,
+          "text": "Flensburg. From time to time plagues such as bubonic plague, caused mainly by rat fleas (Xenopsylla cheopis, a parasite found on brown rats), \"red\" dysentery and other scourges killed a great deal of Flensburg's population."
+        },
+        {
+          "page_id": 4,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. The Mourning Athena or Athena Meditating is a famous relief sculpture dating to around 470-460 BC that has been interpreted to represent Athena Polias. The most famous classical depiction of Athena was the Athena Parthenos, a now-lost 11.5 m (38 ft) gold and ivory statue of her in the Parthenon created by the Athenian sculptor Phidias."
+        },
+        {
+          "page_id": 15,
+          "title": "Athena Parthenos",
+          "is_positive": false,
+          "text": "Athena Parthenos. The statue of Athena is upright, with a tunic reaching to the feet, and on her breast the head of Medusa is worked in ivory. She holds a statue of Victory [Nike] that is approx."
+        },
+        {
+          "page_id": 16,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. During this period, the priestesses of Athena, or plyntrídes, performed a cleansing ritual within the Erechtheion, a sanctuary devoted to Athena and Poseidon. Here Athena's statue was undressed, her clothes washed, and body purified."
+        },
+        {
+          "page_id": 12,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. Athena is a natural patron of universities: At Bryn Mawr College in Pennsylvania a statue of Athena (a replica of the original bronze one in the arts and archaeology library) resides in the Great Hall."
+        },
+        {
+          "page_id": 1,
+          "title": "Athena Parthenos",
+          "is_positive": false,
+          "text": "Athena Parthenos. Athena Parthenos (Ancient Greek: Ἀθηνᾶ Παρθένος) is a lost massive chryselephantine (gold and ivory) sculpture of the Greek goddess Athena, made by Phidias and his assistants and housed in the Parthenon in Athens; this statue was designed as its focal point."
+        },
+        {
+          "page_id": 6,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. This role is expressed in a number of stories about Athena. Marinus of Neapolis reports that when Christians removed the statue of the goddess from the Parthenon, a beautiful woman appeared in a dream to Proclus, a devotee of Athena, and announced that the \"Athenian Lady\" wished to dwell with him."
+        },
+        {
+          "page_id": 13,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. The serpent in the story may be the same one depicted coiled at Athena's feet in Pheidias's famous statue of the Athena Parthenos in the Parthenon."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 6,
+          "title": "Elijah in the wilderness-Exterior of the Duomo-Milan",
+          "is_positive": false,
+          "caption": "Elijah in the wilderness-Exterior of the Duomo-Milan. Elijah in the wilderness-Exterior of the Duomo-Milan Elijah in the wilderness.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "is_positive": true,
+          "caption": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG/450px-Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG"
+        },
+        {
+          "page_id": 16,
+          "title": "Beat door shaped Medusa on the Ministry of Finance",
+          "is_positive": false,
+          "caption": "Beat door shaped Medusa on the Ministry of Finance. Beat door shaped Medusa on the Ministry of Finance Beat door shaped Medusa on the Ministry of Finance",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg/398px-Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg"
+        },
+        {
+          "page_id": 12,
+          "title": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen",
+          "is_positive": false,
+          "caption": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen. Church of the Holy Ghost, Crowcombe - Green Man with Mermen Carvings from the pew ends on the Church of the Holy Ghost, Crowcombe ,Somerset. Dating from 1535, they are some of the best church carvings I have ever seen.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Church_of_the_Holy_Ghost%2C_Crowcombe_-_Green_Man_with_Mermen.jpg"
+        },
+        {
+          "page_id": 14,
+          "title": "E3 2006 medusa costume",
+          "is_positive": false,
+          "caption": "E3 2006 medusa costume. E3 2006 medusa costume A model at the Electronic Entertainment Expo 2006.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/E3_2006_medusa_costume.jpg/450px-E3_2006_medusa_costume.jpg"
+        },
+        {
+          "page_id": 7,
+          "title": "Perseus, A Book of Myths",
+          "is_positive": false,
+          "caption": "Perseus, A Book of Myths",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Perseus%2C_A_Book_of_Myths.jpg/420px-Perseus%2C_A_Book_of_Myths.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Lazienki theatre sculpture",
+          "is_positive": false,
+          "caption": "Lazienki theatre sculpture. Lazienki theatre sculpture Sculpture of a greek philosopher from azienki open-air theatre",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Lazienki_theatre_sculpture.jpg/94px-Lazienki_theatre_sculpture.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "AT 20143 Tritonen- und Najadenbrunnen C, Hugo Haerdtl, northwest side-4668",
+          "is_positive": false,
+          "caption": "AT 20143 Tritonen- und Najadenbrunnen C, Hugo Haerdtl, northwest side-4668. AT 20143 Tritonen- und Najadenbrunnen C, Hugo Haerdtl, northwest side-4668 Triton and NajadFountain C, Artist: Hugo Haerdtl.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/AT_20143_Tritonen-_und_Najadenbrunnen_C%2C_Hugo_Haerdtl%2C_northwest_side-4668.jpg/1200px-AT_20143_Tritonen-_und_Najadenbrunnen_C%2C_Hugo_Haerdtl%2C_northwest_side-4668.jpg"
+        }
+      ]
+    },
+    "docs_only": {
+      "predicted_type": "image",
+      "total_cost": 461,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Flensburg",
+          "is_positive": false,
+          "text": "Flensburg. From time to time plagues such as bubonic plague, caused mainly by rat fleas (Xenopsylla cheopis, a parasite found on brown rats), \"red\" dysentery and other scourges killed a great deal of Flensburg's population."
+        },
+        {
+          "page_id": 4,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. The Mourning Athena or Athena Meditating is a famous relief sculpture dating to around 470-460 BC that has been interpreted to represent Athena Polias. The most famous classical depiction of Athena was the Athena Parthenos, a now-lost 11.5 m (38 ft) gold and ivory statue of her in the Parthenon created by the Athenian sculptor Phidias."
+        },
+        {
+          "page_id": 15,
+          "title": "Athena Parthenos",
+          "is_positive": false,
+          "text": "Athena Parthenos. The statue of Athena is upright, with a tunic reaching to the feet, and on her breast the head of Medusa is worked in ivory. She holds a statue of Victory [Nike] that is approx."
+        },
+        {
+          "page_id": 12,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. Athena is a natural patron of universities: At Bryn Mawr College in Pennsylvania a statue of Athena (a replica of the original bronze one in the arts and archaeology library) resides in the Great Hall."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 6,
+          "title": "Elijah in the wilderness-Exterior of the Duomo-Milan",
+          "is_positive": false,
+          "caption": "Elijah in the wilderness-Exterior of the Duomo-Milan. Elijah in the wilderness-Exterior of the Duomo-Milan Elijah in the wilderness.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "is_positive": true,
+          "caption": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG/450px-Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG"
+        },
+        {
+          "page_id": 16,
+          "title": "Beat door shaped Medusa on the Ministry of Finance",
+          "is_positive": false,
+          "caption": "Beat door shaped Medusa on the Ministry of Finance. Beat door shaped Medusa on the Ministry of Finance Beat door shaped Medusa on the Ministry of Finance",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg/398px-Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg"
+        },
+        {
+          "page_id": 12,
+          "title": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen",
+          "is_positive": false,
+          "caption": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen. Church of the Holy Ghost, Crowcombe - Green Man with Mermen Carvings from the pew ends on the Church of the Holy Ghost, Crowcombe ,Somerset. Dating from 1535, they are some of the best church carvings I have ever seen.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Church_of_the_Holy_Ghost%2C_Crowcombe_-_Green_Man_with_Mermen.jpg"
+        },
+        {
+          "page_id": 14,
+          "title": "E3 2006 medusa costume",
+          "is_positive": false,
+          "caption": "E3 2006 medusa costume. E3 2006 medusa costume A model at the Electronic Entertainment Expo 2006.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/E3_2006_medusa_costume.jpg/450px-E3_2006_medusa_costume.jpg"
+        },
+        {
+          "page_id": 7,
+          "title": "Perseus, A Book of Myths",
+          "is_positive": false,
+          "caption": "Perseus, A Book of Myths",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Perseus%2C_A_Book_of_Myths.jpg/420px-Perseus%2C_A_Book_of_Myths.jpg"
+        },
+        {
+          "page_id": 9,
+          "title": "Lazienki theatre sculpture",
+          "is_positive": false,
+          "caption": "Lazienki theatre sculpture. Lazienki theatre sculpture Sculpture of a greek philosopher from azienki open-air theatre",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Lazienki_theatre_sculpture.jpg/94px-Lazienki_theatre_sculpture.jpg"
+        },
+        {
+          "page_id": 2,
+          "title": "AT 20143 Tritonen- und Najadenbrunnen C, Hugo Haerdtl, northwest side-4668",
+          "is_positive": false,
+          "caption": "AT 20143 Tritonen- und Najadenbrunnen C, Hugo Haerdtl, northwest side-4668. AT 20143 Tritonen- und Najadenbrunnen C, Hugo Haerdtl, northwest side-4668 Triton and NajadFountain C, Artist: Hugo Haerdtl.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/AT_20143_Tritonen-_und_Najadenbrunnen_C%2C_Hugo_Haerdtl%2C_northwest_side-4668.jpg/1200px-AT_20143_Tritonen-_und_Najadenbrunnen_C%2C_Hugo_Haerdtl%2C_northwest_side-4668.jpg"
+        }
+      ]
+    },
+    "images_only": {
+      "predicted_type": "image",
+      "total_cost": 493,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Flensburg",
+          "is_positive": false,
+          "text": "Flensburg. From time to time plagues such as bubonic plague, caused mainly by rat fleas (Xenopsylla cheopis, a parasite found on brown rats), \"red\" dysentery and other scourges killed a great deal of Flensburg's population."
+        },
+        {
+          "page_id": 4,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. The Mourning Athena or Athena Meditating is a famous relief sculpture dating to around 470-460 BC that has been interpreted to represent Athena Polias. The most famous classical depiction of Athena was the Athena Parthenos, a now-lost 11.5 m (38 ft) gold and ivory statue of her in the Parthenon created by the Athenian sculptor Phidias."
+        },
+        {
+          "page_id": 15,
+          "title": "Athena Parthenos",
+          "is_positive": false,
+          "text": "Athena Parthenos. The statue of Athena is upright, with a tunic reaching to the feet, and on her breast the head of Medusa is worked in ivory. She holds a statue of Victory [Nike] that is approx."
+        },
+        {
+          "page_id": 16,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. During this period, the priestesses of Athena, or plyntrídes, performed a cleansing ritual within the Erechtheion, a sanctuary devoted to Athena and Poseidon. Here Athena's statue was undressed, her clothes washed, and body purified."
+        },
+        {
+          "page_id": 12,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. Athena is a natural patron of universities: At Bryn Mawr College in Pennsylvania a statue of Athena (a replica of the original bronze one in the arts and archaeology library) resides in the Great Hall."
+        },
+        {
+          "page_id": 1,
+          "title": "Athena Parthenos",
+          "is_positive": false,
+          "text": "Athena Parthenos. Athena Parthenos (Ancient Greek: Ἀθηνᾶ Παρθένος) is a lost massive chryselephantine (gold and ivory) sculpture of the Greek goddess Athena, made by Phidias and his assistants and housed in the Parthenon in Athens; this statue was designed as its focal point."
+        },
+        {
+          "page_id": 6,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. This role is expressed in a number of stories about Athena. Marinus of Neapolis reports that when Christians removed the statue of the goddess from the Parthenon, a beautiful woman appeared in a dream to Proclus, a devotee of Athena, and announced that the \"Athenian Lady\" wished to dwell with him."
+        },
+        {
+          "page_id": 13,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. The serpent in the story may be the same one depicted coiled at Athena's feet in Pheidias's famous statue of the Athena Parthenos in the Parthenon."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 6,
+          "title": "Elijah in the wilderness-Exterior of the Duomo-Milan",
+          "is_positive": false,
+          "caption": "Elijah in the wilderness-Exterior of the Duomo-Milan. Elijah in the wilderness-Exterior of the Duomo-Milan Elijah in the wilderness.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "is_positive": true,
+          "caption": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG/450px-Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG"
+        },
+        {
+          "page_id": 16,
+          "title": "Beat door shaped Medusa on the Ministry of Finance",
+          "is_positive": false,
+          "caption": "Beat door shaped Medusa on the Ministry of Finance. Beat door shaped Medusa on the Ministry of Finance Beat door shaped Medusa on the Ministry of Finance",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg/398px-Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg"
+        },
+        {
+          "page_id": 12,
+          "title": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen",
+          "is_positive": false,
+          "caption": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen. Church of the Holy Ghost, Crowcombe - Green Man with Mermen Carvings from the pew ends on the Church of the Holy Ghost, Crowcombe ,Somerset. Dating from 1535, they are some of the best church carvings I have ever seen.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Church_of_the_Holy_Ghost%2C_Crowcombe_-_Green_Man_with_Mermen.jpg"
+        }
+      ]
+    },
+    "fixed_budget_full": {
+      "predicted_type": "multimodal",
+      "total_cost": 194,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Flensburg",
+          "is_positive": false,
+          "text": "Flensburg. From time to time plagues such as bubonic plague, caused mainly by rat fleas (Xenopsylla cheopis, a parasite found on brown rats), \"red\" dysentery and other scourges killed a great deal of Flensburg's population."
+        },
+        {
+          "page_id": 4,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. The Mourning Athena or Athena Meditating is a famous relief sculpture dating to around 470-460 BC that has been interpreted to represent Athena Polias. The most famous classical depiction of Athena was the Athena Parthenos, a now-lost 11.5 m (38 ft) gold and ivory statue of her in the Parthenon created by the Athenian sculptor Phidias."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 6,
+          "title": "Elijah in the wilderness-Exterior of the Duomo-Milan",
+          "is_positive": false,
+          "caption": "Elijah in the wilderness-Exterior of the Duomo-Milan. Elijah in the wilderness-Exterior of the Duomo-Milan Elijah in the wilderness.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "is_positive": true,
+          "caption": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG/450px-Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG"
+        },
+        {
+          "page_id": 16,
+          "title": "Beat door shaped Medusa on the Ministry of Finance",
+          "is_positive": false,
+          "caption": "Beat door shaped Medusa on the Ministry of Finance. Beat door shaped Medusa on the Ministry of Finance Beat door shaped Medusa on the Ministry of Finance",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg/398px-Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg"
+        }
+      ]
+    },
+    "dynamic_no_cross_dedup": {
+      "predicted_type": "image",
+      "total_cost": 232,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Flensburg",
+          "is_positive": false,
+          "text": "Flensburg. From time to time plagues such as bubonic plague, caused mainly by rat fleas (Xenopsylla cheopis, a parasite found on brown rats), \"red\" dysentery and other scourges killed a great deal of Flensburg's population."
+        },
+        {
+          "page_id": 13,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. The serpent in the story may be the same one depicted coiled at Athena's feet in Pheidias's famous statue of the Athena Parthenos in the Parthenon."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 6,
+          "title": "Elijah in the wilderness-Exterior of the Duomo-Milan",
+          "is_positive": false,
+          "caption": "Elijah in the wilderness-Exterior of the Duomo-Milan. Elijah in the wilderness-Exterior of the Duomo-Milan Elijah in the wilderness.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "is_positive": true,
+          "caption": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG/450px-Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG"
+        },
+        {
+          "page_id": 16,
+          "title": "Beat door shaped Medusa on the Ministry of Finance",
+          "is_positive": false,
+          "caption": "Beat door shaped Medusa on the Ministry of Finance. Beat door shaped Medusa on the Ministry of Finance Beat door shaped Medusa on the Ministry of Finance",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg/398px-Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg"
+        },
+        {
+          "page_id": 12,
+          "title": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen",
+          "is_positive": false,
+          "caption": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen. Church of the Holy Ghost, Crowcombe - Green Man with Mermen Carvings from the pew ends on the Church of the Holy Ghost, Crowcombe ,Somerset. Dating from 1535, they are some of the best church carvings I have ever seen.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Church_of_the_Holy_Ghost%2C_Crowcombe_-_Green_Man_with_Mermen.jpg"
+        }
+      ]
+    },
+    "dynamic_full": {
+      "predicted_type": "image",
+      "total_cost": 232,
+      "docs": [
+        {
+          "page_id": 2,
+          "title": "Flensburg",
+          "is_positive": false,
+          "text": "Flensburg. From time to time plagues such as bubonic plague, caused mainly by rat fleas (Xenopsylla cheopis, a parasite found on brown rats), \"red\" dysentery and other scourges killed a great deal of Flensburg's population."
+        },
+        {
+          "page_id": 13,
+          "title": "Athena",
+          "is_positive": false,
+          "text": "Athena. The serpent in the story may be the same one depicted coiled at Athena's feet in Pheidias's famous statue of the Athena Parthenos in the Parthenon."
+        }
+      ],
+      "images": [
+        {
+          "page_id": 6,
+          "title": "Elijah in the wilderness-Exterior of the Duomo-Milan",
+          "is_positive": false,
+          "caption": "Elijah in the wilderness-Exterior of the Duomo-Milan. Elijah in the wilderness-Exterior of the Duomo-Milan Elijah in the wilderness.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg"
+        },
+        {
+          "page_id": 1,
+          "title": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "is_positive": true,
+          "caption": "Athena mit Spiegelbild der Medusa (Museumsberg, Flensburg)",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG/450px-Athena_mit_Spiegelbild_der_Medusa_%28Museumsberg%2C_Flensburg%29.JPG"
+        },
+        {
+          "page_id": 16,
+          "title": "Beat door shaped Medusa on the Ministry of Finance",
+          "is_positive": false,
+          "caption": "Beat door shaped Medusa on the Ministry of Finance. Beat door shaped Medusa on the Ministry of Finance Beat door shaped Medusa on the Ministry of Finance",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg/398px-Beat_door_shaped_Medusa_on_the_Ministry_of_Finance.jpg"
+        },
+        {
+          "page_id": 12,
+          "title": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen",
+          "is_positive": false,
+          "caption": "Church of the Holy Ghost, Crowcombe - Green Man with Mermen. Church of the Holy Ghost, Crowcombe - Green Man with Mermen Carvings from the pew ends on the Church of the Holy Ghost, Crowcombe ,Somerset. Dating from 1535, they are some of the best church carvings I have ever seen.",
+          "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Church_of_the_Holy_Ghost%2C_Crowcombe_-_Green_Man_with_Mermen.jpg"
+        }
+      ]
+    }
+  }
+}

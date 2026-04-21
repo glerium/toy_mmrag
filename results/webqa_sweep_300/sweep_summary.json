@@ -1,0 +1,200 @@
+[
+  {
+    "method": "no_compression",
+    "positive_evidence_recall": 0.9133333333333333,
+    "text_positive_recall": 0.8954248366013072,
+    "image_positive_recall": 0.9319727891156463,
+    "avg_prompt_cost": 604.3666666666667,
+    "compression_ratio": 0.0,
+    "avg_docs_kept": 7.88,
+    "avg_images_kept": 7.526666666666666,
+    "budget": 240
+  },
+  {
+    "method": "docs_only",
+    "positive_evidence_recall": 0.7983333333333333,
+    "text_positive_recall": 0.6699346405228758,
+    "image_positive_recall": 0.9319727891156463,
+    "avg_prompt_cost": 425.22333333333336,
+    "compression_ratio": 0.2964149798687331,
+    "avg_docs_kept": 3.91,
+    "avg_images_kept": 7.526666666666666,
+    "budget": 240
+  },
+  {
+    "method": "images_only",
+    "positive_evidence_recall": 0.8783333333333333,
+    "text_positive_recall": 0.8954248366013072,
+    "image_positive_recall": 0.8605442176870748,
+    "avg_prompt_cost": 482.6166666666667,
+    "compression_ratio": 0.2014505542992664,
+    "avg_docs_kept": 7.88,
+    "avg_images_kept": 4.516666666666667,
+    "budget": 240
+  },
+  {
+    "method": "fixed_budget_full",
+    "positive_evidence_recall": 0.6594444444444445,
+    "text_positive_recall": 0.5642701525054467,
+    "image_positive_recall": 0.7585034013605442,
+    "avg_prompt_cost": 204.87333333333333,
+    "compression_ratio": 0.6610115272185759,
+    "avg_docs_kept": 2.736666666666667,
+    "avg_images_kept": 3.08,
+    "budget": 240
+  },
+  {
+    "method": "dynamic_no_cross_dedup",
+    "positive_evidence_recall": 0.7633333333333333,
+    "text_positive_recall": 0.6699346405228758,
+    "image_positive_recall": 0.8605442176870748,
+    "avg_prompt_cost": 215.07,
+    "compression_ratio": 0.6441398709392753,
+    "avg_docs_kept": 2.8266666666666667,
+    "avg_images_kept": 3.236666666666667,
+    "budget": 240
+  },
+  {
+    "method": "dynamic_full",
+    "positive_evidence_recall": 0.7633333333333333,
+    "text_positive_recall": 0.6699346405228758,
+    "image_positive_recall": 0.8605442176870748,
+    "avg_prompt_cost": 206.83666666666667,
+    "compression_ratio": 0.6577629474380895,
+    "avg_docs_kept": 2.7666666666666666,
+    "avg_images_kept": 3.033333333333333,
+    "budget": 240
+  },
+  {
+    "method": "no_compression",
+    "positive_evidence_recall": 0.9133333333333333,
+    "text_positive_recall": 0.8954248366013072,
+    "image_positive_recall": 0.9319727891156463,
+    "avg_prompt_cost": 604.3666666666667,
+    "compression_ratio": 0.0,
+    "avg_docs_kept": 7.88,
+    "avg_images_kept": 7.526666666666666,
+    "budget": 320
+  },
+  {
+    "method": "docs_only",
+    "positive_evidence_recall": 0.855,
+    "text_positive_recall": 0.7810457516339869,
+    "image_positive_recall": 0.9319727891156463,
+    "avg_prompt_cost": 480.44,
+    "compression_ratio": 0.20505212067729306,
+    "avg_docs_kept": 5.223333333333334,
+    "avg_images_kept": 7.526666666666666,
+    "budget": 320
+  },
+  {
+    "method": "images_only",
+    "positive_evidence_recall": 0.8983333333333333,
+    "text_positive_recall": 0.8954248366013072,
+    "image_positive_recall": 0.9013605442176871,
+    "avg_prompt_cost": 530.7666666666667,
+    "compression_ratio": 0.12178037615134307,
+    "avg_docs_kept": 7.88,
+    "avg_images_kept": 5.803333333333334,
+    "budget": 320
+  },
+  {
+    "method": "fixed_budget_full",
+    "positive_evidence_recall": 0.7205555555555555,
+    "text_positive_recall": 0.664488017429194,
+    "image_positive_recall": 0.7789115646258503,
+    "avg_prompt_cost": 276.69,
+    "compression_ratio": 0.5421818984060449,
+    "avg_docs_kept": 3.703333333333333,
+    "avg_images_kept": 3.98,
+    "budget": 320
+  },
+  {
+    "method": "dynamic_no_cross_dedup",
+    "positive_evidence_recall": 0.84,
+    "text_positive_recall": 0.7810457516339869,
+    "image_positive_recall": 0.9013605442176871,
+    "avg_prompt_cost": 293.03333333333336,
+    "compression_ratio": 0.5151398157851194,
+    "avg_docs_kept": 3.763333333333333,
+    "avg_images_kept": 4.256666666666667,
+    "budget": 320
+  },
+  {
+    "method": "dynamic_full",
+    "positive_evidence_recall": 0.84,
+    "text_positive_recall": 0.7810457516339869,
+    "image_positive_recall": 0.9013605442176871,
+    "avg_prompt_cost": 280.51666666666665,
+    "compression_ratio": 0.5358502013126689,
+    "avg_docs_kept": 3.7,
+    "avg_images_kept": 3.9433333333333334,
+    "budget": 320
+  },
+  {
+    "method": "no_compression",
+    "positive_evidence_recall": 0.9133333333333333,
+    "text_positive_recall": 0.8954248366013072,
+    "image_positive_recall": 0.9319727891156463,
+    "avg_prompt_cost": 604.3666666666667,
+    "compression_ratio": 0.0,
+    "avg_docs_kept": 7.88,
+    "avg_images_kept": 7.526666666666666,
+    "budget": 400
+  },
+  {
+    "method": "docs_only",
+    "positive_evidence_recall": 0.88,
+    "text_positive_recall": 0.8300653594771242,
+    "image_positive_recall": 0.9319727891156463,
+    "avg_prompt_cost": 531.7633333333333,
+    "compression_ratio": 0.12013126689096032,
+    "avg_docs_kept": 6.38,
+    "avg_images_kept": 7.526666666666666,
+    "budget": 400
+  },
+  {
+    "method": "images_only",
+    "positive_evidence_recall": 0.9066666666666666,
+    "text_positive_recall": 0.8954248366013072,
+    "image_positive_recall": 0.9183673469387755,
+    "avg_prompt_cost": 568.83,
+    "compression_ratio": 0.058799845568363485,
+    "avg_docs_kept": 7.88,
+    "avg_images_kept": 6.756666666666667,
+    "budget": 400
+  },
+  {
+    "method": "fixed_budget_full",
+    "positive_evidence_recall": 0.7483333333333333,
+    "text_positive_recall": 0.7352941176470589,
+    "image_positive_recall": 0.7619047619047619,
+    "avg_prompt_cost": 345.18333333333334,
+    "compression_ratio": 0.4288511389333186,
+    "avg_docs_kept": 4.61,
+    "avg_images_kept": 4.8566666666666665,
+    "budget": 400
+  },
+  {
+    "method": "dynamic_no_cross_dedup",
+    "positive_evidence_recall": 0.8733333333333333,
+    "text_positive_recall": 0.8300653594771242,
+    "image_positive_recall": 0.9183673469387755,
+    "avg_prompt_cost": 364.68,
+    "compression_ratio": 0.3965914731675032,
+    "avg_docs_kept": 4.6466666666666665,
+    "avg_images_kept": 5.086666666666667,
+    "budget": 400
+  },
+  {
+    "method": "dynamic_full",
+    "positive_evidence_recall": 0.8733333333333333,
+    "text_positive_recall": 0.8300653594771242,
+    "image_positive_recall": 0.9183673469387755,
+    "avg_prompt_cost": 348.16333333333336,
+    "compression_ratio": 0.42392035739892997,
+    "avg_docs_kept": 4.536666666666667,
+    "avg_images_kept": 4.706666666666667,
+    "budget": 400
+  }
+]

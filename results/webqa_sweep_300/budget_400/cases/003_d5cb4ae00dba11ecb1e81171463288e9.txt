@@ -1,0 +1,26 @@
+Q: Are the steps closer together on the spiral staircase at the Vatican Museum or the spiral staircase at Peabody Institute?
+A: The steps on the spiral staircase are closer together at the Peabody Institute than at the Vatican Museum.
+
+[no_compression] type=n/a cost=558
+docs kept: [16, 12, 9, 10, 8, 11, 7, 13]
+images kept: [1, 10, 5, 9, 3, 6, 2, 8]
+
+[docs_only] type=image cost=558
+docs kept: [16, 12, 9, 10, 8, 11, 13, 7]
+images kept: [1, 10, 5, 9, 3, 6, 2, 8]
+
+[images_only] type=image cost=558
+docs kept: [16, 12, 9, 10, 8, 11, 7, 13]
+images kept: [1, 10, 5, 9, 3, 2, 6, 8]
+
+[fixed_budget_full] type=multimodal cost=362
+docs kept: [16, 12, 9, 10, 8]
+images kept: [1, 10, 5, 9, 3]
+
+[dynamic_no_cross_dedup] type=image cost=389
+docs kept: [16, 12, 9]
+images kept: [1, 10, 5, 9, 3, 2, 6, 8]
+
+[dynamic_full] type=image cost=389
+docs kept: [16, 12, 9]
+images kept: [1, 10, 5, 9, 3, 2, 6, 8]
